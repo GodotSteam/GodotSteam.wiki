@@ -1,0 +1,321 @@
+# Functions
+Here is a list of all the functions available in the GodotSteam module. Many will reference appID or steamID. AppID always references to a game, applications, or DLC's ID number in Steam. The steamID, however, can reference a user, lobby session, server, or such.
+
+***
+
+### Basics
+**steamInit()**
+- Starts up the Steam API.
+
+**isSteamRunning()**
+- Returns true/false if Steam is running
+
+**run_callbacks()**
+- From my understanding, this should be run often if you are expecting them. Should be called in the _process(true) function.
+
+***
+
+### Apps
+**hasOtherApp( _int_ appID )**
+- Does the user own the given application/game for this appID?
+
+**getDLCCount()**
+- Get the total number of DLC installed for this application/game.
+
+**isDLCInstalled( _int_ appID )**
+- Is the given DLC appID installed for this application/game?
+
+**requestAppProofOfPurchaseKey( _int_ appID )**
+- Returns purchase key for given application/game in a callback (currently not working).
+
+**isAppInstalled( _int_ appID )**
+- Check if given application/game is installed, not necessarily owned.
+
+**getCurrentGameLanguage()**
+- Get the user's current game language (ie. english, russian, french).
+
+**isVACBanned()**
+- Does the user have a VAC ban for this game.
+
+**getEarliestPurchaseUnixTime( _int_ value )**
+- Returns the Unix time of the purchase of the app.
+
+**isSubscribedFromFreeWeekend()**
+- Checks if the user is subscribed to the current app through a free weekend.
+
+**installDLC( _int_ value )**
+- Install control for optional DLC.
+
+**uninstallDLC( _int_ value )**
+- Uninstall control for optional DLC.
+
+**isSubscribed()**
+_Active only on Godot 3 branch_
+- Is user subscribed too...? Lacks notes from Valve.
+
+**isLowViolence()**
+_Active only on Godot 3 branch_
+- Set to low violence in Steam? Lacks notes from Valve.
+
+**isCybercafe()**
+_Active only on Godot 3 branch_
+- Is user a cyber cafe? Lacks notes from Valve.
+
+**isSubscribedApp( _int_ value )**
+_Active only on Godot 3 branch_
+- Checks ownership of another game related to yours: a demo, etc.
+
+**getAppBuildId()**
+_Active only on Godot 3 branch_
+- Returns the build ID for this application; will change based on backend updates.
+
+***
+
+### Friends
+
+**getFriendCount()**
+- Get the number of friends the user has.
+
+**getPersonaName()**
+- Get the user's Steam username.
+
+**getFriendPersonaName( _int_ steamID )**
+- Get the given user's Steam username.
+
+**setGameInfo( _string_ server key, _string_ server value )**
+- Set the game information in Steam; used in 'View Game Info'. Must be set as a key/value pair; multiple may be set.
+
+**clearGameInfo()**
+- Clear the game information in Steam; used in 'View Game Info'.
+
+**inviteFriend( _int_ steamID, _string_ connection )**
+- Invite friend to current game/lobby.  Connection string is usually an IP address and port.
+
+**setPlayedWith( _int_ steamID )**
+- Set player as 'Played With' for current game.
+
+**getRecentPlayers()**
+- Get list of players user has recently played game with.
+
+**getFriendAvatar( _int_ size )**
+- Get player's avatar.
+
+**activateGameOverlay( _string_ dialog )**
+- Activates the overlay with optional dialog to open the following: "Friends", "Community", "Players", "Settings", "OfficialGameGroup", "Stats", "Achievements", "LobbyInvite".
+
+**activateGameOverlayToUser( _string_ url, _int_ steamID )**
+- Activates the overlay to the following: "steamid", "chat", "jointrade", "stats", "achievements", "friendadd", "friendremove", "friendrequestaccept", "friendrequestignore".
+
+**activateGameOverlayToWebPage( _string_ url )**
+- Activates the overlay with specified web address.
+
+**activateGameOverlayToStore( _int_ appID )**
+- Activates the overlay with the application/game Steam store page.
+
+**activateGameOverlayInviteDialog( _int_ steamID )**
+- Activates game overlay to open the invite dialog. Invitations will be sent for the provided lobby.
+
+**getUserSteamGroups()**
+- Get list of user's Steam groups; a mix of different Steamworks API group functions.
+
+**getUserSteamFriends()**
+- Get a list of user's Steam friends; a mix of different Steamworks API friend functions.
+
+**activateGameOverlayInviteDialog( _int_ steamID )**
+- Activates game overlay to open the invite dialog. Invitations will be sent for the provided lobby.
+
+***
+
+### Matchmaking
+
+**createLobby( _int_ lobby type, _int_ max members )**
+- Create a lobby on the Steam servers, if private the lobby will not be returned by any RequestLobbyList() call.
+
+**joinLobby( _int_ lobby ID )**
+- Join an existing lobby.
+
+**leaveLobby( _int_ lobby ID )**
+- Leave a lobby, this will take effect immediately on the client side, other users will be notified by LobbyChatUpdate_t callback.
+
+**inviteUserToLobby( _int_ lobby ID, _int_ steamID )**
+- Invite another user to the lobby, the target user will receive a LobbyInvite_t callback, will return true if the invite is successfully sent, whether or not the target responds.
+
+***
+
+### Music
+
+**musicIsEnabled()**
+- Is Steam music enabled?
+
+**musicIsPlaying()**
+- Is Steam music playing something?
+
+**musicGetVolume()**
+- Get the volume level of the music. Returned as a float.
+
+**musicPause()**
+- Pause whatever Steam music is playing.
+
+**musicPlay()**
+- Play current track/album.
+
+**musicPlayNext()**
+- Play next track/album.
+
+**musicPlayPrev()**
+- Play previous track/album.
+
+**musicSetVolume( _float_ value )**
+- Set the volume of Steam music. Must pass a float between 0.0 and 1.0.
+
+***
+
+### Screenshots
+
+**triggerScreenshot()**
+- Causes the Steam overlay to take a screenshot.
+
+***
+
+### UGC (User Generated Content) / Workshop
+
+**getNumSubscribedItems()**
+- Number of subscribed items.
+
+**getItemState( _int_ file ID )**
+- Get EItemState flags about item on this client.
+
+**downloadItem( _int_ file ID, _bool_ high priority )**
+- Download new or update already installed item. If returns true, wait for DownloadItemResult_t. If item is already installed, then files on disk should not be used until callback received.
+
+**suspendDownloads( _bool_ suspend )**
+- SuspendDownloads( true ) will suspend all workshop downloads until SuspendDownloads( false ) is called or the game ends.
+
+***
+
+### Users
+
+**getSteamID()**
+- Get the user's Steam ID (ID3).
+
+**loggedOn()**
+- Check, true/false, if user is logged into Steam currently.
+
+**getPlayerSteamLevel()**
+- Get the user's Steam level.
+
+**getUserDataFolder()**
+- Get the user's Steam installation path.
+
+**advertiseGame( _string_ server IP, _int_ port )**
+- (LEGACY FUNCTION) Set data to be replicated to friends so that they can join your game.
+
+**getGameBadgeLevel( _int_ series, _bool_ foil )**
+- Trading Card badges data access, if you only have one set of cards, the series will be 1.
+
+***
+
+### User Statistics
+
+**getAchievement( _string_ name )**
+-Return true/false if use has given achievement. Must be name given in Steamworks backend.
+
+**getStatInt( _string_ name )**
+- Get the value of an integer statistic. Must be name given in Steamworks backend.
+
+**getStatFloat( _string_ name )**
+- Get the value of a float statistic. Must be name given in Steamworks backend.
+
+**resetAllStats( _bool_ achievements too )**
+- Reset all Steam statistics; optional to reset achievements.
+
+**requestCurrentStats()**
+-  Request all statistics and achievements from Steam servers.
+
+**setAchievement( _string_ name )**
+- Set a given achievement. Must be the name given in Steamworks backend.
+
+**setStatFloat( _string_ name, _float_ value )**
+- Set a statistic. Must be the name given in Steamworks backend.
+
+**setStatInt( _string_ name, _int_ value )**
+- Set a statistic. Must be the name given in Steamworks backend.
+
+**storeStats()**
+- Store all statistics, and achievements, on Steam servers; must be called to "pop" achievements.
+
+**clearAchievement( _string_ name )**
+- Clears a given achievement. Must be the name given in Steamworks backend.
+
+**findLeaderboard( _string_ name )**
+- Find a given leaderboard, by name.
+
+**getLeaderboardName()**
+- Get the name of a leaderboard.
+
+**getLeaderboardEntryCount()**
+- Get the total number of entries in a leaderboard, as of the last request.
+
+**downloadLeaderboardEntries( _int_ start, _int_ end, _int_ type )**
+- Request all rows for friends of user.
+
+**downloadLeaderboardEntriesForUsers( _array_ users ID )**
+- Request a maximum of 100 users with only one outstanding call at a time.
+
+**uploadLeaderboardScore( _int_ score, _bool_ keep best )**
+- Upload a leaderboard score for the user.
+
+**getDownloadedLeaderboardEntry( _string_ handle, _int_ entry count )**
+- Once all entries are accessed, the data will be freed up and the handle will become invalid, use this to store it.
+
+**updateLeaderboardHandle( _string_ handle )**
+- Update the currently used leaderboard handle.
+
+**getLeaderboardHandle()**
+- Get the currently used leaderboard handle.
+
+**getLeaderboardEntries()**
+- Get the currently used leaderboard entries.
+
+**getAchievementAndUnlockTime( _string_ name, _bool_ achieved, _int_ unlock time )**
+- Get the achievement status, and the time it was unlocked if unlocked (in seconds since January 1, 19).
+
+**indicateAchievementProgress( _string_ name, _int_ current progress, _int_ max progress )**
+- Achievement progress, triggers an AchievementProgress callback, that is all.
+
+***
+
+### Utilities
+
+**getCurrentBatteryPower()**
+- Get the amount of battery power, clearly for laptops.
+
+**getIPCountry()**
+- Get the user's country by IP.
+
+**getSecondsSinceAppActive()**
+- Returns seconds since application/game was started.
+
+**getServerRealTime()**
+- Get the actual time.
+
+**isOverlayEnabled()**
+- Returns true/false if Steam overlay is enabled.
+
+**isSteamRunningInVR()**
+- Is Steam running in VR?.
+
+**getSteamUILanguage()**
+- Get the Steam user interface language.
+
+**getAppID()**
+- Get the Steam ID of the running application/game.
+
+**setOverlayNotificationPosition( _int_ pos )**
+- Set the position where overlay shows notifications. Accepts integers 0-3 (top left, top right, bottom left, bottom right).
+
+**isSteamInBigPictureMode()**
+- Returns true if Steam & the Steam Overlay are running in Big Picture mode.
+
+**startVRDashboard()**
+- Ask SteamUI to create and render its OpenVR dashboard.
