@@ -2,16 +2,16 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 **Version 1.1.0**
-    Added: getCurrentGameLanguage
-    Added: Pre-compiled engines and templates for Windows
-    Added: change log to documentation
-    Changed: minor things in godotsteam.cpp
+- Added: getCurrentGameLanguage
+- Added: Pre-compiled engines and templates for Windows
+- Added: change log to documentation
+- Changed: minor things in godotsteam.cpp
 
 ***
 
 ## Godot 3 Module
 **Version 2.0.0**
-    Added: isSubscribed, isLowViolence, isCybercafe, isSubscribedApp, and getAppBuildId functions
+- Added: isSubscribed, isLowViolence, isCybercafe, isSubscribedApp, and getAppBuildId functions
 
 ***
 
