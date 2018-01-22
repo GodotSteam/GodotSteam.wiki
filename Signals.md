@@ -1,4 +1,3 @@
-# Signals
 Here is a list of all the signals available in the GodotSteam module.
 
 ***
