@@ -1,5 +1,3 @@
-Quick How-To For GodotSteam on Godot 2 / 3
-----------
 - Download the branch corresponding to your Godot version.
 - Download and unpack the [Steamworks SDK](https://partner.steamgames.com); this requires a Steam developer account.
 - Download and unpack the [Godot source](https://github.com/godotengine/godot); preferably 2.0.3 or higher.
