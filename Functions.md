@@ -1,4 +1,3 @@
-# Functions
 Here is a list of all the functions available in the GodotSteam module. Many will reference appID or steamID. AppID always references to a game, applications, or DLC's ID number in Steam. The steamID, however, can reference a user, lobby session, server, or such.
 
 ***
