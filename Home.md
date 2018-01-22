@@ -1,5 +1,21 @@
 # Welcome to the GodotSteam wiki!
 
-This will be the future home of the GodotSteam documentation to make it easier to update.
+This is the wiki section for GodotSteam, a Steamworks module for Godot Engine, and GodotSteam for GDNative ([more on GDNative for Godot 3.0 here](https://godotengine.org/article/dlscript-here)). The module project was initially forked from [Kermer's excellent fork](https://github.com/Kermer/GodotSteam) and has grown from there.
 
-Please come back at a later time.
+Want to get started? There are a few things you'll need to start working with the wrapper:
+
+**GodotSteam Module For Godot 2 / 3**
+- The Steamworks SDK (https://partner.steamgames.com/).
+- A Steamworks account.
+- The Godot Engine source code; preferably 2.0.3 or higher (https://github.com/godotengine/godot).
+
+**GodotSteam For GDNative**
+- The Steamworks SDK (https://partner.steamgames.com/).
+- A Steamworks account.
+- Godot Engine 3.0 (https://github.com/GodotBuilder/godot-builds/releases).
+- **(Recommended)** Download the CPP bindings and Godot headers.
+- **(Alternatively)** Download the GDNative Starter kit.
+
+From there, check out the how-to guides for either [the GDNative version](https://github.com/Gramps/GodotSteam/wiki/How-To-On-GDNative) or [the Godot 2/3 version](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3) here in the wiki.
+
+To get the most out of the wrapper you'll want to be logged into your Steam client if testing your game or any scenes. Please note that if you are not logged into Steam when you try to run your project from the editor, the game will crash immediately.
