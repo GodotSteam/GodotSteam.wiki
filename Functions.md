@@ -50,23 +50,23 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Uninstall control for optional DLC.
 
 **isSubscribed()**
-_Active only on Godot 3 branch_
+- _Active only on Godot 3 branch_
 - Is user subscribed too...? Lacks notes from Valve.
 
 **isLowViolence()**
-_Active only on Godot 3 branch_
+- _Active only on Godot 3 branch_
 - Set to low violence in Steam? Lacks notes from Valve.
 
 **isCybercafe()**
-_Active only on Godot 3 branch_
+- _Active only on Godot 3 branch_
 - Is user a cyber cafe? Lacks notes from Valve.
 
 **isSubscribedApp( _int_ value )**
-_Active only on Godot 3 branch_
+- _Active only on Godot 3 branch_
 - Checks ownership of another game related to yours: a demo, etc.
 
 **getAppBuildId()**
-_Active only on Godot 3 branch_
+- _Active only on Godot 3 branch_
 - Returns the build ID for this application; will change based on backend updates.
 
 ***
