@@ -1,7 +1,9 @@
 ### 1. Preparing
 - Download the branch corresponding to your Godot version.
 - Download and unpack the [Steamworks SDK](https://partner.steamgames.com); this requires a Steam developer account.
-- Download and unpack the [Godot source](https://github.com/godotengine/godot); preferably 2.0.3 or higher.
+- Download and unpack the [Godot source](https://github.com/godotengine/godot)
+    - For GodotSteam with Godot 2, preferably use 2.0.3 or higher.
+    - For GodotSteam with Godot 3, preferably use 3.0 or higher.
 
 ### 2. Copy The Steamworks SDK
 - Move the following to godotsteam/sdk/:
@@ -27,7 +29,6 @@
 - Recompile for your platform:
   - Windows ( http://docs.godotengine.org/en/stable/reference/compiling_for_windows.html )
   - Linux ( http://docs.godotengine.org/en/stable/reference/compiling_for_x11.html )
-    - If not using Godot 2.0.3 or higher, you must add openssl=no when compiling because it has problems with libcrypto (class StreamPeerSSL can't use).
   - OSX ( http://docs.godotengine.org/en/stable/reference/compiling_for_osx.html )
     - When creating templates for this, please refer to this post for assistance as the documentation is a bit lacking ( http://steamcommunity.com/app/404790/discussions/0/364042703865087202/ ).
 
