@@ -191,7 +191,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - _Returns 1 if it does, 0 if it does not._
 
 **filePersisted( _string_ file )**
-- Checks if a specific file is persisted in the Steam Cloud.
+- Checks if a specific file is persisted in the Steam Cloud.  **Depreciated: PS3 Only**
 - _Returns 1 if it has, 0 if it has not._
 
 **getFileSize( _string_ file )**
