@@ -10,7 +10,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Check if the Steam client is running.
 - _Returns 1 if Steam is running and 0 if not._
 
-**restartAppIfNecessary( _int_ appID )
+**restartAppIfNecessary( _int_ appID )**
 - Checks if your executable was launched through Steam and relaunches it through Steam if it wasn't.
 - _Returns bool._
 
