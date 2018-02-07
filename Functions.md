@@ -169,6 +169,49 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 ***
 
+### Remote Storage
+
+**fileWrite( _string_ file, _void_ data, _int_ data)**
+- Write user file to remote online storage.
+
+**fileRead( _string_ file, _void_ data, _int_ data to read)**
+- Read user file from remote online storage.
+- _Returns a Dictionary with d["ret"] and d["buf"]._
+
+**fileForget( _string_ file )**
+- File is "forgotten" and not overwritten or read? Valve documentation is not clear on this function.
+- _Returns 1 if forgotten, 0 if not._
+
+**fileDelete( _string_ file )**
+- Delete user file from remote online storage.
+- _Return 1 if deleted successfully, 0 if not._
+
+**fileExists( _string_ file )**
+- Check if a remote file exists.
+- _Returns 1 if it does, 0 if it does not._
+
+**filePersisted( _string_ file )**
+- Check if a file persisted across platforms or computers? Valve documentation is not clear on what this function does.
+- _Returns 1 if it has, 0 if it has not._
+
+**getFileSize( _string_ file )**
+- Get the size of the current file.
+- _Returns the file size in bytes._
+
+**getFileTimestamp( _string_ file )**
+- Get the timestamp of when the file was uploaded.
+- _Returns datetime in Unix format (presumably)._
+
+**isCloudEnabledForAccount()**
+- Check if Cloud Saves/Storage is enabled for the user's account.
+- _Returns 1 if enabled, 0 if not._
+
+**isCloudEnabledForApp()**
+- Check if Cloud Saves/Storage is enabled for the application.
+- _Returns 1 if enabled, 0 if not._
+
+***
+
 ### Screenshots
 
 **triggerScreenshot()**
