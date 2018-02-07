@@ -200,7 +200,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 **getFileTimestamp( _string_ file )**
 - Get the timestamp of when the file was uploaded.
-- _Returns datetime in Unix format (presumably)._
+- _Returns datetime in Unix format._
 
 **isCloudEnabledForAccount()**
 - Check if Cloud Saves/Storage is enabled for the user's account.
