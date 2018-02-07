@@ -179,7 +179,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - _Returns a Dictionary with d["ret"] and d["buf"]._
 
 **fileForget( _string_ file )**
-- File is "forgotten" and not overwritten or read? Valve documentation is not clear on this function.
+- Deletes the file from remote storage, but leaves it on the local disk and remains accessible from the API.
 - _Returns 1 if forgotten, 0 if not._
 
 **fileDelete( _string_ file )**
@@ -191,7 +191,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - _Returns 1 if it does, 0 if it does not._
 
 **filePersisted( _string_ file )**
-- Check if a file persisted across platforms or computers? Valve documentation is not clear on what this function does.
+- Checks if a specific file is persisted in the Steam Cloud.
 - _Returns 1 if it has, 0 if it has not._
 
 **getFileSize( _string_ file )**
