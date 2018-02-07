@@ -7,7 +7,12 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Starts up the Steam API.
 
 **isSteamRunning()**
-- Returns true/false if Steam is running
+- Check if the Steam client is running.
+- _Returns 1 if Steam is running and 0 if not._
+
+**restartAppIfNecessary( _int_ appID )
+- Checks if your executable was launched through Steam and relaunches it through Steam if it wasn't.
+- _Returns bool._
 
 **run_callbacks()**
 - From my understanding, this should be run often if you are expecting them. Should be called in the _process(true) function.
@@ -202,6 +207,10 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Get the timestamp of when the file was uploaded.
 - _Returns datetime in Unix format._
 
+**getFileCount()**
+- Get the number of files saved on Steam Cloud.
+- _Returns an integer; the number of files present for the current user, including files in subfolders._
+
 **isCloudEnabledForAccount()**
 - Check if Cloud Saves/Storage is enabled for the user's account.
 - _Returns 1 if enabled, 0 if not._
@@ -209,6 +218,10 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **isCloudEnabledForApp()**
 - Check if Cloud Saves/Storage is enabled for the application.
 - _Returns 1 if enabled, 0 if not._
+
+**setCloudEnabledForApp( bool enabled )**
+- Enable or disable Steam Cloud for this application. This must only ever be called as the direct result of the user explicitly requesting that it's enabled or not. This is typically accomplished with a checkbox within your in-game options.
+- _Returns bool._
 
 ***
 
