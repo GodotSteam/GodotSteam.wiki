@@ -1,6 +1,16 @@
 The change log for the repository. Since the change logs start well after the project had been going, versioning will be a bit weird!  The Godot 3 version of the module will start a version 2.0.0 as it will eventually replace the Godot 2 version outright.
 
 ## Godot 2 Module
+
+**Version 1.2.1 Updates**
+- Changed: instances of int32 and int64 to int32_t and int64_t respectively; mostly for Linux compilation
+- Changed: readme to reflect Godot 3 release
+
+**Version 1.2.0 Updates**
+- Added: Remote Storage functionality for Steam Cloud, thanks to marcelofg55
+- Added: new functions to documentation
+- Changed: SCsub file to include "no-pie" fix for Ubuntu 16.10 and higher
+
 **Version 1.1.0**
 - Added: getCurrentGameLanguage
 - Added: Pre-compiled engines and templates for Windows
@@ -10,8 +20,23 @@ The change log for the repository. Since the change logs start well after the pr
 ***
 
 ## Godot 3 Module
-**Version 2.0.0**
-- Added: isSubscribed, isLowViolence, isCybercafe, isSubscribedApp, and getAppBuildId functions
+
+**Version 2.2.0 Changes**
+- Added: getNumberOfCurrentPlayers, thanks to marcelofg55
+- Added: leaderboard_uploaded and number_of_current_players callbacks, thanks to marcelofg55
+
+**Version 2.1.1 Changes**
+- Fixed: fileRead and fileWrite, thanks to marcelofg55
+
+**Version 2.1.0 Changes**
+- Added: two more functions for Remote Storage
+- Changed: instances of int32 and int64 to int32_t and int64_t respectively; mostly for Linux compilation
+- Removed: -no-pie from SCsub; now suggested for Ubuntu 16.10 and higher
+
+**Version 2.0.0 Changes**
+- Added: Remote Storage functionality for Steam Cloud, thanks to marcelofg55
+- Added: new functions to documentation
+- Changed: SCsub file to include "no-pie" fix for Ubuntu 16.10 and higher
 
 ***
 
