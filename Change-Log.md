@@ -2,6 +2,11 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 
+**Version 1.3.0 Updates**
+- Added: getNumberOfCurrentPlayers, thanks to marcelofg55
+- Added: leaderboard_uploaded and number_of_current_players callbacks, thanks to marcelofg55
+- Changed: signals in godotsteam.h with CCallback instead of SteamCallback
+
 **Version 1.2.1 Updates**
 - Changed: instances of int32 and int64 to int32_t and int64_t respectively; mostly for Linux compilation
 - Changed: readme to reflect Godot 3 release
