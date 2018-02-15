@@ -43,3 +43,9 @@ Here is a list of all the signals available in the GodotSteam module.
 
 **_dlc_installed**
 - Posted after the user gains ownership of DLC & that DLC is installed.
+
+**_get_auth_session_ticket_response**
+- Response from getAuthSessionTicket
+
+**_validate_auth_ticket_response**
+- Called when an authentication ticket has been validated
