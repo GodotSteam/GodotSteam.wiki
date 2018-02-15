@@ -26,6 +26,12 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 3 Module
 
+**Version 2.3.0 Changes**
+- Added: implemented Auth Session functions, thanks to marcelofg55
+
+**Version 2.2.1 Changes**
+- Fixed: getFileTimestamp and getSteamID return types, thanks to marcelofg55
+
 **Version 2.2.0 Changes**
 - Added: getNumberOfCurrentPlayers, thanks to marcelofg55
 - Added: leaderboard_uploaded and number_of_current_players callbacks, thanks to marcelofg55
