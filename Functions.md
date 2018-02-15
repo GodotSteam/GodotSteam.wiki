@@ -268,6 +268,18 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **getGameBadgeLevel( _int_ series, _bool_ foil )**
 - Trading Card badges data access, if you only have one set of cards, the series will be 1.
 
+**getAuthSessionTicket()**
+- Get an authentication ticket
+
+**cancelAuthTicket( _int_ ticket )**
+- Cancels an authentication ticket
+
+**beginAuthSession( _int_ ticket, _int_ steamID )**
+- Authenticate the ticket from the entity's Steam ID to be sure it is valid and isn't reused
+
+**endAuthSession(( _int_ steamID)**
+- Ends an authentication session
+
 ***
 
 ### User Statistics
