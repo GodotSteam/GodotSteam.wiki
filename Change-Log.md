@@ -2,6 +2,10 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 
+**Version 1.4.0 Update**
+- Added: Auth Session functions added to Godot 3 branch thanks to marcelofg55
+- Added: Auth Session constants
+
 **Version 1.3.0 Updates**
 - Added: getNumberOfCurrentPlayers, thanks to marcelofg55
 - Added: leaderboard_uploaded and number_of_current_players callbacks, thanks to marcelofg55
