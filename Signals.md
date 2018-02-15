@@ -17,9 +17,14 @@ Here is a list of all the signals available in the GodotSteam module.
 - _Currently not functional in Godot 3 branch_
 - Signal that the avatar has been loaded.
 
+**_number_of_current_players**
+- Signal number of current players (online + offline)
+
 **_leaderboard_loaded**
-- _Currently not functional in Godot 3 branch_
 - Signal a leaderboard has been loaded or has failed.
+
+**_leaderboard_uploaded**
+- Signal a leaderboard entry has been uploaded
 
 **_leaderboard_entries_loaded**
 - Signal leaderboard entries are downloaded.
