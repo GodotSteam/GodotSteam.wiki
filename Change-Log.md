@@ -2,6 +2,12 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 
+**Version 1.5.0 Update**
+- Added: more Screenshot features
+- Added: notes for callback
+- Changed: documentation to reflect new features and signals
+- Fixed: types in _validate_auth_ticket_response
+
 **Version 1.4.0 Update**
 - Added: Auth Session functions added to Godot 3 branch thanks to marcelofg55
 - Added: Auth Session constants
