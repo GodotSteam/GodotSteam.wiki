@@ -251,7 +251,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 ### Users
 
 **getSteamID()**
-- Get the user's Steam ID (ID3).
+- Get the user's Steam ID (ID64).
+- _Returns Steam ID64_
 
 **loggedOn()**
 - Check, true/false, if user is logged into Steam currently.
