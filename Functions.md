@@ -227,8 +227,17 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 ### Screenshots
 
+**hookScreenshots( _bool_ hook)**
+- Toggles whether the overlay handles screenshots
+
+**isScreenshotsHooked()**
+- Checks if the app is hooking screenshots
+
 **triggerScreenshot()**
 - Causes the Steam overlay to take a screenshot.
+
+**writeScreenshot( _array_ data, _int_ width, _int_ height)**
+- Writes a screenshot to the user's Steam screenshot library
 
 ***
 
