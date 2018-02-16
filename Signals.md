@@ -49,3 +49,6 @@ Here is a list of all the signals available in the GodotSteam module.
 
 **_validate_auth_ticket_response**
 - Called when an authentication ticket has been validated
+
+**_screenshot_ready**
+- A screenshot has been requested by the user
