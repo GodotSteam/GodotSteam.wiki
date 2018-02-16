@@ -32,6 +32,7 @@ The change log for the repository. Since the change logs start well after the pr
 
 **Version 2.4.0 Changes**
 - Added: more Screenshot features
+- Added: notes for callback
 - Fixed: types in _validate_auth_ticket_response
 
 **Version 2.3.0 Changes**
