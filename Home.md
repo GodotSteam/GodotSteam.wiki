@@ -15,7 +15,6 @@ There are a few things you'll need to start working with the wrapper:
 - A Steamworks account.
 - Godot Engine 3.0 (https://github.com/GodotBuilder/godot-builds/releases).
 - **(Recommended)** Download the CPP bindings and Godot headers.
-- **(Alternatively)** Download the GDNative Starter kit.
 
 ### Working With It
 From there, check out the how-to guides for either [the GDNative version](https://github.com/Gramps/GodotSteam/wiki/How-To-On-GDNative) or [the Godot 2/3 version](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3) here in the wiki.
