@@ -29,9 +29,6 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **isDLCInstalled( _int_ appID )**
 - Is the given DLC appID installed for this application/game?
 
-**requestAppProofOfPurchaseKey( _int_ appID )**
-- Returns purchase key for given application/game in a callback (currently not working).
-
 **isAppInstalled( _int_ appID )**
 - Check if given application/game is installed, not necessarily owned.
 
