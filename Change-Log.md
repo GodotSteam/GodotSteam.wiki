@@ -2,6 +2,12 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 
+**Version 1.5.1 Update**
+- Added: minor notes
+- Removed: is_valid for updateLeaderboardHandle
+- Removed: depreciated function requestAppProofOfPurchaseKey
+- Removed: callback for requestAppProofOfPurchaseKey
+
 **Version 1.5.0 Update**
 - Added: more Screenshot features
 - Added: notes for callback
