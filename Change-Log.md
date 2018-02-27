@@ -7,6 +7,7 @@ The change log for the repository. Since the change logs start well after the pr
 - Removed: is_valid for updateLeaderboardHandle
 - Removed: depreciated function requestAppProofOfPurchaseKey
 - Removed: callback for requestAppProofOfPurchaseKey
+- Removed: commented out depreciated functions
 
 **Version 1.5.0 Update**
 - Added: more Screenshot features
@@ -47,6 +48,7 @@ The change log for the repository. Since the change logs start well after the pr
 - Fixed: leaderboard_update signal
 - Removed: depreciated function requestAppProofOfPurchaseKey
 - Removed: related callback to requestAppProofOfPurchaseKey
+- Removed: commented out depreciated functions
 
 **Version 2.4.0 Changes**
 - Added: more Screenshot features
