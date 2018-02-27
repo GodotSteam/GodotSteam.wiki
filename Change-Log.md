@@ -42,6 +42,11 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 3 Module
 
+**Version 2.4.1 Changes**
+- Added: some notes
+- Removed: depreciated function requestAppProofOfPurchaseKey
+- Removed: related callback to requestAppProofOfPurchaseKey
+
 **Version 2.4.0 Changes**
 - Added: more Screenshot features
 - Added: notes for callback
