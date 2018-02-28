@@ -52,3 +52,9 @@ Here is a list of all the signals available in the GodotSteam module.
 
 **_screenshot_ready**
 - A screenshot has been requested by the user
+
+**_user_stats_received**
+- User stats are ready
+
+**_global_achievement_percentages_ready**
+- Global achievements percentages are ready
