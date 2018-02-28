@@ -2,6 +2,9 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 
+**Version 1.6.0 Changes**
+- Added: getFileNameAndSize, getQuota, getSyncPlatforms functions
+
 **Version 1.5.1 Update**
 - Added: getNumAchievements, getAchievementAchievedPercent, requestGlobalAchievementPercentages functions
 - Added: related signals to new functions
