@@ -216,9 +216,18 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Check if Cloud Saves/Storage is enabled for the application.
 - _Returns 1 if enabled, 0 if not._
 
-**setCloudEnabledForApp( bool enabled )**
+**setCloudEnabledForApp( _bool_ enabled )**
 - Enable or disable Steam Cloud for this application. This must only ever be called as the direct result of the user explicitly requesting that it's enabled or not. This is typically accomplished with a checkbox within your in-game options.
 - _Returns bool._
+
+**getFileNameAndSize( _int_ file)**
+- Gets the file name and size of a file from the index.
+
+**getQuota()**
+- Gets the number of bytes available, and used on the users Steam Cloud storage.
+
+**getSyncPlatforms( _string_ file)
+- Obtains the platforms that the specified file will synchronize to.
 
 ***
 
