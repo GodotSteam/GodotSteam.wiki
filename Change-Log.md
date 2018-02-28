@@ -45,6 +45,9 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 3 Module
 
+**Version 2.5.0 Changes**
+- Added: getFileNameAndSize, getQuota, getSyncPlatforms functions
+
 **Version 2.4.1 Changes**
 - Added: getNumAchievements, getAchievementAchievedPercent, requestGlobalAchievementPercentages functions
 - Added: related signals to new functions
