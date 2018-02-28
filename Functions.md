@@ -360,6 +360,15 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **indicateAchievementProgress( _string_ name, _int_ current progress, _int_ max progress )**
 - Achievement progress, triggers an AchievementProgress callback, that is all.
 
+**getNumAchievements()**
+- Get the number of achievements
+
+**getAchievementAchievedPercent( _string_ name)**
+- Returns the percentage of users who have unlocked the specified achievement
+
+**requestGlobalAchievementPercentages()**
+- Asynchronously fetch the data for the percentages
+
 ***
 
 ### Utilities
