@@ -4,6 +4,8 @@ The change log for the repository. Since the change logs start well after the pr
 
 **Version 1.6.0 Changes**
 - Added: getFileNameAndSize, getQuota, getSyncPlatforms functions
+- Changed: small corrections with Steam ID variable
+- Fixed: small things with getQuota
 
 **Version 1.5.1 Update**
 - Added: getNumAchievements, getAchievementAchievedPercent, requestGlobalAchievementPercentages functions
@@ -50,6 +52,8 @@ The change log for the repository. Since the change logs start well after the pr
 
 **Version 2.5.0 Changes**
 - Added: getFileNameAndSize, getQuota, getSyncPlatforms functions
+- Changed: small corrections with Steam ID variable
+- Fixed: small things with getQuota
 
 **Version 2.4.1 Changes**
 - Added: getNumAchievements, getAchievementAchievedPercent, requestGlobalAchievementPercentages functions
