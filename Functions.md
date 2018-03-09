@@ -245,6 +245,12 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **writeScreenshot( _array_ data, _int_ width, _int_ height)**
 - Writes a screenshot to the user's Steam screenshot library
 
+**addScreenshotToLibrary( _string_ filename, _string_ thumbnail name, _int_ width, _int_ height )**
+- Adds a screenshot to the user's Steam screenshot library from disk.
+
+**setLocation( _int_ screenshot, _string_ location )**
+- Sets optional metadata about a screenshot's location.
+
 ***
 
 ### UGC (User Generated Content) / Workshop
