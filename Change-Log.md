@@ -99,6 +99,7 @@ The change log for the repository. Since the change logs start well after the pr
 **Version 2.0.0**
 - Added: all current GodotSteam functions and signals
 - Added: godotsteam.h file
+- Changed: compile process; big thanks to **willnationsdev**
 - Changed: various parts of the CPP files
 - Removed: pre-compiled TSCN and TRES files
 
