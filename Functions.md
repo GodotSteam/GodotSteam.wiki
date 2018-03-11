@@ -70,6 +70,67 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - _Active only on Godot 3 branch_
 - Returns the build ID for this application; will change based on backend updates.
 
+**getCurrentBetaName()**
+- Checks if the user is running from a beta branch, and gets the name of the branch if they are
+
+***
+
+### Controller
+
+**activateActionSet( _int_ controllerHandle, _int_ actionSetHandle)**
+- Reconfigure the controller to use the specified action set.
+
+**getActionSetHandle( _string_ actionSetName)**
+- Lookup the handle for an action set.
+
+**getAnalogActionData( _int_ controllerHandle, _int_ analogActionHandle)**
+- Returns the current state of the supplied analog game action.
+
+**getAnalogActionHandle( _string_ actionName)**
+- Get the handle of the specified analog action.
+
+**getAnalogActionOrigins _int_ controllerHandle, _int_ actionSetHandle, _int_ analogActionHandle)**
+- Get the origin(s) for an analog action within an action.
+
+**getConnectedControllers()**
+- Get current controllers handles.
+
+**getControllerForGamepadIndex( _int_ index)**
+- Returns the associated controller handle for the specified emulated gamepad.
+
+**getCurrentActionSet( _int_ controllerHandle)**
+- Get the currently active action set for the specified controller.
+
+**getDigitalActionData( _int_ controllerHandle, _int_ digitalActionHandle)**
+- Returns the current state of the supplied digital game action.
+
+**getDigitalActionHandle( _string_ actionName)**
+- Get the handle of the specified digital action.
+
+**getDigitalActionOrigins( _int_ controllerHandle, _int_ actionSetHandle, _int_ digitalActionHandle)**
+- Get the origin(s) for an analog action within an action.
+
+**getGamepadIndexForController( _int_ controllerHandle)**
+- Returns the associated gamepad index for the specified controller.
+
+**getMotionData( _int_ controllerHandle)**
+- Returns raw motion data for the specified controller.
+
+**init()**
+- Start SteamControllers interface.
+
+**runFrame()**
+- Syncronize controllers.
+
+**showBindingPanel( _int_ controllerHandle)**
+- Invokes the Steam overlay and brings up the binding screen.
+
+**shutdown()**
+- Stop SteamControllers interface.
+
+**triggerVibration( _int_ controllerHandle, _int_ leftSpeed, _int_ rightSpeed)**
+- Trigger a vibration event on supported controllers.
+
 ***
 
 ### Friends
