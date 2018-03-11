@@ -50,6 +50,15 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 3 Module
 
+**Version 2.6.0 Changes**
+- Added: getCurrentBetaName, addScreenshotToLibrary, and setLocation (courtesy of marcelofg55)
+- Added: Steam controller functionality (courtesy of marcelofg55)
+
+**Version 2.5.0 Changes**
+- Added: getFileNameAndSize, getQuota, and getSyncPlatforms functions (courtesy of marcelofg55)
+- Changed: small corrections with Steam ID variable
+- Fixed: small things with getQuota
+
 **Version 2.5.0 Changes**
 - Added: getFileNameAndSize, getQuota, getSyncPlatforms functions
 - Changed: small corrections with Steam ID variable
