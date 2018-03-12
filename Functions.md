@@ -481,3 +481,50 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 **startVRDashboard()**
 - Ask SteamUI to create and render its OpenVR dashboard.
+
+***
+
+### Workshop
+
+**downloadItem( _int_ publishedFileID, _bool_ highPriority )**
+- Download new or update already installed item. If returns true, wait for DownloadItemResult_t. If item is already installed, then files on disk should not be used until callback received. If item is not subscribed to, it will be cached for some time. If highPriority is set, any other item download will be suspended and this item downloaded ASAP.
+
+
+**suspendDownloads( _bool_ suspend )**
+- SuspendDownloads( true ) will suspend all workshop downloads until SuspendDownloads( false ) is called or the game ends.
+
+**startItemUpdate( _AppId_t_ appID, _int_ publishedFileID )**
+- Starts the item update process.
+
+**getItemState( _int_ publishedFileID )**
+- Gets the current state of a workshop item on this client.
+
+**createItem( _AppId_t_ appID, _int_ fileType )**
+- create new item for this app with no content attached yet.
+
+**setItemTitle( _int_ updateHandle, _string_ title )**
+- Sets a new title for an item.
+
+**setItemDescription( _int_ updateHandle, _string_ description )**
+- Sets a new description for an item.
+
+**setItemUpdateLanguage( _int_ updateHandle, _string_ language )**
+- Sets the language of the title and description that will be set in this item update.
+
+**setItemMetadata( _int_ updateHandle, _string_ metadata )**
+- Sets arbitrary metadata for an item. This metadata can be returned from queries without having to download and install the actual content.
+
+**setItemVisibility( _int_ updateHandle, _int_ visibility )**
+- Sets the visibility of an item.
+
+**setItemTags( _int_ updateHandle, _string_ stringArray, _int_ stringCount )**
+- Sets arbitrary developer specified tags on an item.
+
+**setItemContent( _int_ updateHandle, _string_ contentFolder )**
+- Sets the folder that will be stored as the content for an item.
+
+**setItemPreview( _int_ updateHandle, _string_ previewFile )**
+-Sets the primary preview image for the item.
+
+**submitItemUpdate( _int_ updateHandle, _string_ changeNote )**
+- Uploads the changes made to an item to the Steam Workshop; to be called after setting your changes.
