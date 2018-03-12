@@ -524,7 +524,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Sets the folder that will be stored as the content for an item.
 
 **setItemPreview( _int_ updateHandle, _string_ previewFile )**
--Sets the primary preview image for the item.
+- Sets the primary preview image for the item.
 
 **submitItemUpdate( _int_ updateHandle, _string_ changeNote )**
 - Uploads the changes made to an item to the Steam Workshop; to be called after setting your changes.
