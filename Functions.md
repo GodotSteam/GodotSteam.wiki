@@ -397,6 +397,12 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **clearAchievement( _string_ name )**
 - Clears a given achievement. Must be the name given in Steamworks backend.
 
+**getAchievementDisplayAttribute( _string_ name, _string_ key)**
+- Get general attributes for an achievement
+
+**getAchievementName( _int_ achievement)**
+- Gets the 'API name' for an achievement index
+
 **getNumberOfCurrentPlayers()**
 - Asynchronously retrieves the total number of players currently playing the current game. Both online and in offline mode.
 
