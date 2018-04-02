@@ -18,13 +18,13 @@ Here is a list of all the signals available in the GodotSteam module.
 - Signal that the avatar has been loaded.
 
 **_number_of_current_players**
-- Signal number of current players (online + offline)
+- Signal number of current players (online + offline).
 
 **_leaderboard_loaded**
 - Signal a leaderboard has been loaded or has failed.
 
 **_leaderboard_uploaded**
-- Signal a leaderboard entry has been uploaded
+- Signal a leaderboard entry has been uploaded.
 
 **_leaderboard_entries_loaded**
 - Signal leaderboard entries are downloaded.
@@ -45,16 +45,19 @@ Here is a list of all the signals available in the GodotSteam module.
 - Posted after the user gains ownership of DLC & that DLC is installed.
 
 **_get_auth_session_ticket_response**
-- Response from getAuthSessionTicket
+- Response from getAuthSessionTicket.
 
 **_validate_auth_ticket_response**
-- Called when an authentication ticket has been validated
+- Called when an authentication ticket has been validated.
 
 **_screenshot_ready**
-- A screenshot has been requested by the user
+- A screenshot has been requested by the user.
 
 **_user_stats_received**
-- User stats are ready
+- User stats are ready.
 
 **_global_achievement_percentages_ready**
-- Global achievements percentages are ready
+- Global achievements percentages are ready.
+
+**_user_achievement_icon_fetched**
+- Result of an achievement icon that has been fetched.
