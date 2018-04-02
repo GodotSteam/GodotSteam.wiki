@@ -1,6 +1,5 @@
 Here is a list of all the signals available in the GodotSteam module.
 
-***
 **_lobby_created**
 - Signal the lobby has been created.
 
