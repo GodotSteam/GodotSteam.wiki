@@ -51,69 +51,64 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Uninstall control for optional DLC.
 
 **isSubscribed()**
-- _Active only on Godot 3 branch_
 - Is user subscribed too...? Lacks notes from Valve.
 
 **isLowViolence()**
-- _Active only on Godot 3 branch_
 - Set to low violence in Steam? Lacks notes from Valve.
 
 **isCybercafe()**
-- _Active only on Godot 3 branch_
 - Is user a cyber cafe? Lacks notes from Valve.
 
 **isSubscribedApp( _int_ value )**
-- _Active only on Godot 3 branch_
 - Checks ownership of another game related to yours: a demo, etc.
 
 **getAppBuildId()**
-- _Active only on Godot 3 branch_
 - Returns the build ID for this application; will change based on backend updates.
 
 **getCurrentBetaName()**
-- Checks if the user is running from a beta branch, and gets the name of the branch if they are
+- Checks if the user is running from a beta branch, and gets the name of the branch if they are.
 
 ***
 
 ### Controller
 
-**activateActionSet( _int_ controllerHandle, _int_ actionSetHandle)**
+**activateActionSet( _int_ controllerHandle, _int_ actionSetHandle )**
 - Reconfigure the controller to use the specified action set.
 
-**getActionSetHandle( _string_ actionSetName)**
+**getActionSetHandle( _string_ actionSetName )**
 - Lookup the handle for an action set.
 
-**getAnalogActionData( _int_ controllerHandle, _int_ analogActionHandle)**
+**getAnalogActionData( _int_ controllerHandle, _int_ analogActionHandle )**
 - Returns the current state of the supplied analog game action.
 
-**getAnalogActionHandle( _string_ actionName)**
+**getAnalogActionHandle( _string_ actionName )**
 - Get the handle of the specified analog action.
 
-**getAnalogActionOrigins _int_ controllerHandle, _int_ actionSetHandle, _int_ analogActionHandle)**
+**getAnalogActionOrigins _int_ controllerHandle, _int_ actionSetHandle, _int_ analogActionHandle )**
 - Get the origin(s) for an analog action within an action.
 
 **getConnectedControllers()**
 - Get current controllers handles.
 
-**getControllerForGamepadIndex( _int_ index)**
+**getControllerForGamepadIndex( _int_ index )**
 - Returns the associated controller handle for the specified emulated gamepad.
 
-**getCurrentActionSet( _int_ controllerHandle)**
+**getCurrentActionSet( _int_ controllerHandle )**
 - Get the currently active action set for the specified controller.
 
-**getDigitalActionData( _int_ controllerHandle, _int_ digitalActionHandle)**
+**getDigitalActionData( _int_ controllerHandle, _int_ digitalActionHandle )**
 - Returns the current state of the supplied digital game action.
 
-**getDigitalActionHandle( _string_ actionName)**
+**getDigitalActionHandle( _string_ actionName )**
 - Get the handle of the specified digital action.
 
-**getDigitalActionOrigins( _int_ controllerHandle, _int_ actionSetHandle, _int_ digitalActionHandle)**
+**getDigitalActionOrigins( _int_ controllerHandle, _int_ actionSetHandle, _int_ digitalActionHandle )**
 - Get the origin(s) for an analog action within an action.
 
-**getGamepadIndexForController( _int_ controllerHandle)**
+**getGamepadIndexForController( _int_ controllerHandle )**
 - Returns the associated gamepad index for the specified controller.
 
-**getMotionData( _int_ controllerHandle)**
+**getMotionData( _int_ controllerHandle )**
 - Returns raw motion data for the specified controller.
 
 **init()**
@@ -122,13 +117,13 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **runFrame()**
 - Syncronize controllers.
 
-**showBindingPanel( _int_ controllerHandle)**
+**showBindingPanel( _int_ controllerHandle )**
 - Invokes the Steam overlay and brings up the binding screen.
 
 **shutdown()**
 - Stop SteamControllers interface.
 
-**triggerVibration( _int_ controllerHandle, _int_ leftSpeed, _int_ rightSpeed)**
+**triggerVibration( _int_ controllerHandle, _int_ leftSpeed, _int_ rightSpeed )**
 - Trigger a vibration event on supported controllers.
 
 ***
@@ -234,10 +229,10 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 ### Remote Storage
 
-**fileWrite( _string_ file, _void_ data, _int_ data)**
+**fileWrite( _string_ file, _void_ data, _int_ data )**
 - Write user file to remote online storage.
 
-**fileRead( _string_ file, _void_ data, _int_ data to read)**
+**fileRead( _string_ file, _void_ data, _int_ data to read) **
 - Read user file from remote online storage.
 - _Returns a Dictionary with d["ret"] and d["buf"]._
 
@@ -281,30 +276,30 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Enable or disable Steam Cloud for this application. This must only ever be called as the direct result of the user explicitly requesting that it's enabled or not. This is typically accomplished with a checkbox within your in-game options.
 - _Returns bool._
 
-**getFileNameAndSize( _int_ file)**
+**getFileNameAndSize( _int_ file )**
 - Gets the file name and size of a file from the index.
 
 **getQuota()**
 - Gets the number of bytes available, and used on the users Steam Cloud storage.
 
-**getSyncPlatforms( _string_ file)
+**getSyncPlatforms( _string_ file )**
 - Obtains the platforms that the specified file will synchronize to.
 
 ***
 
 ### Screenshots
 
-**hookScreenshots( _bool_ hook)**
-- Toggles whether the overlay handles screenshots
+**hookScreenshots( _bool_ hook )**
+- Toggles whether the overlay handles screenshots.
 
 **isScreenshotsHooked()**
-- Checks if the app is hooking screenshots
+- Checks if the app is hooking screenshots.
 
 **triggerScreenshot()**
 - Causes the Steam overlay to take a screenshot.
 
-**writeScreenshot( _array_ data, _int_ width, _int_ height)**
-- Writes a screenshot to the user's Steam screenshot library
+**writeScreenshot( _array_ data, _int_ width, _int_ height )**
+- Writes a screenshot to the user's Steam screenshot library.
 
 **addScreenshotToLibrary( _string_ filename, _string_ thumbnail name, _int_ width, _int_ height )**
 - Adds a screenshot to the user's Steam screenshot library from disk.
@@ -352,16 +347,16 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Trading Card badges data access, if you only have one set of cards, the series will be 1.
 
 **getAuthSessionTicket()**
-- Get an authentication ticket
+- Get an authentication ticket.
 
 **cancelAuthTicket( _int_ ticket )**
-- Cancels an authentication ticket
+- Cancels an authentication ticket.
 
 **beginAuthSession( _int_ ticket, _int_ steamID )**
-- Authenticate the ticket from the entity's Steam ID to be sure it is valid and isn't reused
+- Authenticate the ticket from the entity's Steam ID to be sure it is valid and isn't reused.
 
-**endAuthSession(( _int_ steamID)**
-- Ends an authentication session
+**endAuthSession(( _int_ steamID )**
+- Ends an authentication session.
 
 ***
 
@@ -397,11 +392,14 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **clearAchievement( _string_ name )**
 - Clears a given achievement. Must be the name given in Steamworks backend.
 
-**getAchievementDisplayAttribute( _string_ name, _string_ key)**
-- Get general attributes for an achievement
+**getAchievementDisplayAttribute( _string_ name, _string_ key )**
+- Get general attributes for an achievement.
 
-**getAchievementName( _int_ achievement)**
-- Gets the 'API name' for an achievement index
+**getAchievementName( _int_ achievement )**
+- Gets the 'API name' for an achievement index.
+
+**getAchievementIcon( _string_ name )**
+- Gets the icon for an achievement.
 
 **getNumberOfCurrentPlayers()**
 - Asynchronously retrieves the total number of players currently playing the current game. Both online and in offline mode.
@@ -443,13 +441,13 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Achievement progress, triggers an AchievementProgress callback, that is all.
 
 **getNumAchievements()**
-- Get the number of achievements
+- Get the number of achievements.
 
-**getAchievementAchievedPercent( _string_ name)**
-- Returns the percentage of users who have unlocked the specified achievement
+**getAchievementAchievedPercent( _string_ name )**
+- Returns the percentage of users who have unlocked the specified achievement.
 
 **requestGlobalAchievementPercentages()**
-- Asynchronously fetch the data for the percentages
+- Asynchronously fetch the data for the percentages.
 
 ***
 
@@ -471,7 +469,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Returns true/false if Steam overlay is enabled.
 
 **isSteamRunningInVR()**
-- Is Steam running in VR?.
+- Is Steam running in VR?
 
 **getSteamUILanguage()**
 - Get the Steam user interface language.
@@ -488,13 +486,18 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **startVRDashboard()**
 - Ask SteamUI to create and render its OpenVR dashboard.
 
+**getImageRGBA( _int_ image )**
+- Gets the image bytes from an image handle.
+
+**getImageSize _(int_ image )**
+- Gets the size of a Steam image handle.
+
 ***
 
 ### Workshop
 
 **downloadItem( _int_ publishedFileID, _bool_ highPriority )**
 - Download new or update already installed item. If returns true, wait for DownloadItemResult_t. If item is already installed, then files on disk should not be used until callback received. If item is not subscribed to, it will be cached for some time. If highPriority is set, any other item download will be suspended and this item downloaded ASAP.
-
 
 **suspendDownloads( _bool_ suspend )**
 - SuspendDownloads( true ) will suspend all workshop downloads until SuspendDownloads( false ) is called or the game ends.
