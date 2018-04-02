@@ -51,7 +51,7 @@ The change log for the repository. Since the change logs start well after the pr
 ## Godot 3 Module
 
 **Version 2.7.0 Changes**
-- Added: getAchievementDisplayAttribute and getAchievementName (courtesy of marcelofg55)
+- Added: getAchievementDisplayAttribute, getAchievementName, getAchievementIcon, getImageRGBA, and getImageSize (courtesy of marcelofg55)
 
 **Version 2.6.0 Changes**
 - Added: getCurrentBetaName, addScreenshotToLibrary, and setLocation (courtesy of marcelofg55)
