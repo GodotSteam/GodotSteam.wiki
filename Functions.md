@@ -20,23 +20,29 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 ***
 
 ### Apps
-**hasOtherApp( _int_ appID )**
-- Does the user own the given application/game for this appID?
+**isSubscribed()**
+- Checks if the active user is subscribed to the current App ID.
 
-**getDLCCount()**
-- Get the total number of DLC installed for this application/game.
+**isLowViolence()**
+- Checks if the license owned by the user provides low violence depots.
 
-**isDLCInstalled( _int_ appID )**
-- Is the given DLC appID installed for this application/game?
+**isCybercafe()**
+- Checks whether the current App ID is for Cyber Cafes.
 
-**isAppInstalled( _int_ appID )**
-- Check if given application/game is installed, not necessarily owned.
+**isVACBanned()**
+- Does the user have a VAC ban for this game.
 
 **getCurrentGameLanguage()**
 - Get the user's current game language (ie. english, russian, french).
 
-**isVACBanned()**
-- Does the user have a VAC ban for this game.
+**getAvailableGameLanguages()**
+- Gets a comma separated list of the languages the current app supports.
+
+**isSubscribedApp( _int_ value )**
+- Checks ownership of another game related to yours: a demo, etc.
+
+**isDLCInstalled( _int_ value )**
+- Checks if the user owns a specific DLC and if the DLC is installed.
 
 **getEarliestPurchaseUnixTime( _int_ value )**
 - Returns the Unix time of the purchase of the app.
@@ -44,29 +50,48 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **isSubscribedFromFreeWeekend()**
 - Checks if the user is subscribed to the current app through a free weekend.
 
+**getDLCCount()**
+- Get the total number of DLC installed for this application/game.
+
+**getDLCDataByIndex()**
+- Returns metadata for a DLC by index.
+
 **installDLC( _int_ value )**
 - Install control for optional DLC.
 
 **uninstallDLC( _int_ value )**
 - Uninstall control for optional DLC.
 
-**isSubscribed()**
-- Is user subscribed too...? Lacks notes from Valve.
+**getCurrentBetaName()**
+- Checks if the user is running from a beta branch, and gets the name of the branch if they are.
 
-**isLowViolence()**
-- Set to low violence in Steam? Lacks notes from Valve.
+**markContentCorrupt( _bool_ missingFilesOnly )**
+- Allows you to force verify game content on next launch.
 
-**isCybercafe()**
-- Is user a cyber cafe? Lacks notes from Valve.
+**getInstalledDepots( _int_ appID, _int_ depots, _int_ maxDepots )**
+- Gets a list of all installed depots for a given App ID in mount order.
 
-**isSubscribedApp( _int_ value )**
-- Checks ownership of another game related to yours: a demo, etc.
+**getAppInstallDir( _int_ appID )**
+- Gets the install folder for a specific AppID.
+
+**isAppInstalled( _int_ appID )**
+- Check if given application/game is installed, not necessarily owned.
+
+**getAppOwner()**
+- Gets the Steam ID of the original owner of the current app. If it's different from the current user then it is borrowed.
+
+**getLaunchQueryParam( _string_ key )**
+- Gets the associated launch parameter if the game is run via steam://run/<appid>/?param1=value1;param2=value2;param3=value3 etc.
 
 **getAppBuildId()**
 - Returns the build ID for this application; will change based on backend updates.
 
-**getCurrentBetaName()**
-- Checks if the user is running from a beta branch, and gets the name of the branch if they are.
+**getFileDetails( _string_ filename )**
+- Asynchronously retrieves metadata details about a specific file in the depot manifest.
+
+**hasOtherApp( _int_ appID )**
+- _Removed in Godot 3 module_
+- Does the user own the given application/game for this appID?
 
 ***
 
