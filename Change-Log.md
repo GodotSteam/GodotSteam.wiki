@@ -54,6 +54,7 @@ The change log for the repository. Since the change logs start well after the pr
 - Added: getAchievementDisplayAttribute, getAchievementName, getAchievementIcon, getImageRGBA, and getImageSize (courtesy of marcelofg55)
 - Added: all missing SteamApps functions
 - Changed: NULL statements for achievement functions
+- Changed: cleaned up and organized signal functions in godotteam.h
 - Removed: hasOtherApp function
 
 **Version 2.6.0 Changes**
