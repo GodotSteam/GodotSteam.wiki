@@ -7,6 +7,7 @@ The change log for the repository. Since the change logs start well after the pr
 - Added: all missing SteamApps functions
 - Changed: NULL statements for achievement functions
 - Changed: cleaned up and organized signal functions in godotteam.h
+- Fixed: issue with getAchievement failing to compile
 - Removed: hasOtherApp function
 
 **Version 1.7.0 Changes**
@@ -71,6 +72,7 @@ The change log for the repository. Since the change logs start well after the pr
 - Changed: cleaned up and organized signal functions in godotteam.h
 - Fixed: issue with dictionary formatting in a function
 - Fixed: missing NULL statement
+- Fixed: issue with getAchievement failing to compile
 - Removed: hasOtherApp function
 
 **Version 2.6.0 Changes**
