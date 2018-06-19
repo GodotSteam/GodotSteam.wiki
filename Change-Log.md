@@ -148,3 +148,10 @@ The change log for the repository. Since the change logs start well after the pr
 - Added: GodotSteam GDNative documentation
 - Changed: SConstruct file from GDNative to support architecture recognition or accept bit arguement in SCONS
 - Bugs: Windows does not work for compiling yet, waiting for GDNative update
+
+***
+
+## Server
+
+**Version 0.0.1**
+- Added: Added: basically everything in Steam server main
