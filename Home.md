@@ -1,6 +1,6 @@
 # Welcome to the GodotSteam wiki!
 
-This is the wiki section for GodotSteam, a Steamworks module for Godot Engine, and GodotSteam for GDNative ([more on GDNative for Godot 3.0 here](https://godotengine.org/article/dlscript-here)). The module project was initially forked from [Kermer's excellent fork](https://github.com/Kermer/GodotSteam) which was forked from [Mavhod's original](https://github.com/Mavhod/GodotSteam). It has since grown from there with more functionality, newer GDNative and Godot 3 versions, direct Steamworks API codebase, and more.
+This is the wiki section for GodotSteam, a Steamworks module for Godot Engine, and GodotSteam for GDNative ([more on GDNative for Godot 3.0 here](https://godotengine.org/article/dlscript-here)). The module project was initially forked from [Kermer's excellent fork](https://github.com/Kermer/GodotSteam) which was forked from [Mavhod's original](https://github.com/Mavhod/GodotSteam). It has since grown from there with more functionality, newer GDNative and Godot 3 versions, direct Steamworks API codebase, Steam Server functionality, and more.
 
 ### Want to get started?
 There are a few things you'll need to start working with the wrapper:
