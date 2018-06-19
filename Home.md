@@ -16,8 +16,15 @@ There are a few things you'll need to start working with the wrapper:
 - Godot Engine 3.0 (https://github.com/GodotBuilder/godot-builds/releases).
 - **(Recommended)** Download the CPP bindings and Godot headers.
 
+**GodotSteam Server For Godot 3**
+- The Steamworks SDK (https://partner.steamgames.com/).
+- A Steamworks account.
+- The Godot Engine source code; preferably 3.0 or higher (https://github.com/godotengine/godot).
+
 ### Working With It
 From there, check out the how-to guides for either [the GDNative version](https://github.com/Gramps/GodotSteam/wiki/How-To-On-GDNative) or [the Godot 2/3 version](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3) here in the wiki.
+
+The server code is currently experimental and will be folder into the normal module once functional.
 
 To get the most out of the wrapper you'll want to be logged into your Steam client if testing your game or any scenes. Please note that if you are not logged into Steam when you try to run your project from the editor, the game will crash immediately.
 
