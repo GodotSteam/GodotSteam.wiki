@@ -2,6 +2,15 @@ Here is a list of all the signals available in the GodotSteam Server module.
 
 ***
 
+**_server_Connect_Failure**
+- Server has failed connecting to the Steam back-end. Provides a result reason and possibly retrying.
+
+**_server_Connected**
+- Server has connected to the Steam back-end; serverData has no fields.
+
+**_server_Disconnected**
+- Called if the client has lost connection to the Steam servers. Real-time services will be disabled until a matching SteamServersConnected_t has been posted.
+
 **_client_approved**
 - Client has been approved to connect to this game server.
 
