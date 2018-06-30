@@ -131,3 +131,9 @@ Here is a list of all the functions available in the GodotSteam Server module. M
 
 **forceHeartbeat()**
 - Force a heartbeat to Steam at next opportunity.
+
+**associateWithClan( _int_ clanID )**
+- Associate this game server with this clan for the purposes of computing player compatibility.
+
+**computeNewPlayerCompatibility( _int_ steamID )**
+- Ask if any of the current players dont want to play with this new player - or vice versa.
