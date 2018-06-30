@@ -153,5 +153,11 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Server
 
+**Version 0.0.2**
+- Added: all of the result enums
+- Added: missing signals
+- Changed: module folder name
+- Removed: depreciated functions
+
 **Version 0.0.1**
 - Added: Added: basically everything in Steam server main
