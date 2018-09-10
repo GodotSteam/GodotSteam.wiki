@@ -2,6 +2,16 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 
+**Version 1.9.0 Changes**
+- Added: all remaining matchmaking functions
+- Added: all remaining friend functions
+- Changed: getRecentPlayers to include timestamp
+- Changed: naming of leaderboard_handle and leaderboard_entries for consistency
+- Changed: getAchievement to dictionary (courtesy of jandrewlong)
+- Fixed: invite functions giving incorrect steam ids
+- Fixed: getInstalledDepots, getDLCDownloadProgress, getItemUpdateProgress, getSubscribedItems
+- Removed: setGameInfo, clearGameInfo, inviteFriend
+
 **Version 1.8.0 Changes**
 - Added: getAchievementDisplayAttribute, getAchievementName, getAchievementIcon, getImageRGBA, and getImageSize (courtesy of marcelofg55)
 - Added: all missing SteamApps functions
@@ -64,6 +74,16 @@ The change log for the repository. Since the change logs start well after the pr
 ***
 
 ## Godot 3 Module
+
+**Version 2.8.0 Changes**
+- Added: all remaining matchmaking functions
+- Added: all remaining friend functions
+- Changed: getRecentPlayers to include timestamp
+- Changed: naming of leaderboard_handle and leaderboard_entries for consistency
+- Changed: getAchievement to dictionary (courtesy of jandrewlong)
+- Fixed: invite functions giving incorrect steam ids
+- Fixed: getInstalledDepots, getDLCDownloadProgress, getItemUpdateProgress, getSubscribedItems
+- Removed: setGameInfo, clearGameInfo, inviteFriend
 
 **Version 2.7.0 Changes**
 - Added: getAchievementDisplayAttribute, getAchievementName, getAchievementIcon, getImageRGBA, and getImageSize (courtesy of marcelofg55)
