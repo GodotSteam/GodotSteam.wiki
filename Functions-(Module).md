@@ -4,152 +4,149 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 ### Basics
 **steamInit()**
-- Starts up the Steam API.
+- Bool - Starts up the Steam API.
 
 **isSteamRunning()**
-- Check if the Steam client is running.
-- _Returns 1 if Steam is running and 0 if not._
+- Bool - Check if the Steam client is running. Returns 1 if so and 0 if not.
 
 **restartAppIfNecessary( _int_ appID )**
-- Checks if your executable was launched through Steam and relaunches it through Steam if it wasn't.
-- _Returns bool._
+- Bool - Checks if your executable was launched through Steam and relaunches it through Steam if it wasn't.
 
 **run_callbacks()**
-- From my understanding, this should be run often if you are expecting them. Should be called in the _process(true) function.
+- Void - This should be run often; best if called in the _process(delta) function.
 
 ***
 
 ### Apps
 **isSubscribed()**
-- Checks if the active user is subscribed to the current App ID.
+- Bool - Checks if the active user is subscribed to the current App ID. Returns true/false.
 
 **isLowViolence()**
-- Checks if the license owned by the user provides low violence depots.
+- Bool - Checks if the license owned by the user provides low violence depots. Returns true/false.
 
 **isCybercafe()**
-- Checks whether the current App ID is for Cyber Cafes.
+- Bool - Checks whether the current App ID is for Cyber Cafes. Returns true/false.
 
 **isVACBanned()**
-- Does the user have a VAC ban for this game.
+- Bool - Does the user have a VAC ban for this game. Returns true/false.
 
 **getCurrentGameLanguage()**
-- Get the user's current game language (ie. english, russian, french).
+- String - Get the user's current game language (ie. english, russian, french). Returns two letter country language code.
 
 **getAvailableGameLanguages()**
-- Gets a comma separated list of the languages the current app supports.
+- String - Gets a comma separated list of the languages the current app supports.
 
 **isSubscribedApp( _int_ value )**
-- Checks ownership of another game related to yours: a demo, etc.
+- Bool - Checks ownership of another game related to yours: a demo, etc. Returns true/false.
 
 **isDLCInstalled( _int_ value )**
-- Checks if the user owns a specific DLC and if the DLC is installed.
+- Bool - Checks if the user owns a specific DLC and if the DLC is installed. Returns true/false.
 
 **getEarliestPurchaseUnixTime( _int_ value )**
-- Returns the Unix time of the purchase of the app.
+- Int - Returns the Unix time of the purchase of the app.
 
 **isSubscribedFromFreeWeekend()**
-- Checks if the user is subscribed to the current app through a free weekend.
+- Bool - Checks if the user is subscribed to the current app through a free weekend. Returns true/false.
 
 **getDLCCount()**
-- Get the total number of DLC installed for this application/game.
+- Int - Get the total number of DLC installed for this application/game.
 
 **getDLCDataByIndex()**
-- Returns metadata for a DLC by index.
+- Array - Returns metadata for a DLC by index; contains dictionaries of ID, available or not, and name.
 
 **installDLC( _int_ value )**
-- Install control for optional DLC.
+- Void - Install control for optional DLC.
 
 **uninstallDLC( _int_ value )**
-- Uninstall control for optional DLC.
+- Void - Uninstall control for optional DLC.
 
 **getCurrentBetaName()**
-- Checks if the user is running from a beta branch, and gets the name of the branch if they are.
+- String - Checks if the user is running from a beta branch, and gets the name of the branch if they are.
 
 **markContentCorrupt( _bool_ missingFilesOnly )**
-- Allows you to force verify game content on next launch.
+- Bool - Allows you to force verify game content on next launch. Returns true/false depending on success.
 
 **getInstalledDepots( _int_ appID, _int_ depots, _int_ maxDepots )**
-- Gets a list of all installed depots for a given App ID in mount order.
+- Array - Gets a list of all installed depots for a given App ID in mount order.
 
 **getAppInstallDir( _int_ appID )**
-- Gets the install folder for a specific AppID.
+- String - Gets the install folder for a specific AppID.
 
 **isAppInstalled( _int_ appID )**
-- Check if given application/game is installed, not necessarily owned.
+- Bool - Check if given application/game is installed, not necessarily owned. Returns true/false.
 
 **getAppOwner()**
-- Gets the Steam ID of the original owner of the current app. If it's different from the current user then it is borrowed.
+- Int - Gets the Steam ID of the original owner of the current app. If it's different from the current user then it is borrowed.
 
 **getLaunchQueryParam( _string_ key )**
-- Gets the associated launch parameter if the game is run via steam://run/<appid>/?param1=value1;param2=value2;param3=value3 etc.
+- String - Gets the associated launch parameter if the game is run via steam://run/<appid>/?param1=value1;param2=value2;param3=value3 etc.
+
+**getDLCDownloadProgress( _int_ appID )**
+- Dictionary - Gets the download progress for optional DLC; contains success, downloaded, and total.
 
 **getAppBuildId()**
-- Returns the build ID for this application; will change based on backend updates.
+- Int - Returns the build ID for this application; will change based on backend updates.
 
 **getFileDetails( _string_ filename )**
-- Asynchronously retrieves metadata details about a specific file in the depot manifest.
-
-**hasOtherApp( _int_ appID )**
-- _Removed in Godot 3 module_
-- Does the user own the given application/game for this appID?
+- Void - Asynchronously retrieves metadata details about a specific file in the depot manifest.
 
 ***
 
 ### Controller
 
 **activateActionSet( _int_ controllerHandle, _int_ actionSetHandle )**
-- Reconfigure the controller to use the specified action set.
+- Void - Reconfigure the controller to use the specified action set.
 
 **getActionSetHandle( _string_ actionSetName )**
-- Lookup the handle for an action set.
+- Int - Lookup the handle for an action set. Returns the handle ID.
 
 **getAnalogActionData( _int_ controllerHandle, _int_ analogActionHandle )**
-- Returns the current state of the supplied analog game action.
+- Dictionary - Returns the current state of the supplied analog game action; contains mode, x, y, and active.
 
 **getAnalogActionHandle( _string_ actionName )**
-- Get the handle of the specified analog action.
+- Int - Get the handle of the specified analog action. Returns the handle ID.
 
 **getAnalogActionOrigins _int_ controllerHandle, _int_ actionSetHandle, _int_ analogActionHandle )**
-- Get the origin(s) for an analog action within an action.
+- Array - Get the origin(s) for an analog action within an action.
 
 **getConnectedControllers()**
-- Get current controllers handles.
+- Array - Get current controllers handles.
 
 **getControllerForGamepadIndex( _int_ index )**
-- Returns the associated controller handle for the specified emulated gamepad.
+- Int - Returns the associated controller handle for the specified emulated gamepad.
 
 **getCurrentActionSet( _int_ controllerHandle )**
-- Get the currently active action set for the specified controller.
+- Int - Get the currently active action set for the specified controller. Returns the handle ID.
 
 **getDigitalActionData( _int_ controllerHandle, _int_ digitalActionHandle )**
-- Returns the current state of the supplied digital game action.
+- Dictionary - Returns the current state of the supplied digital game action; contains state and active.
 
 **getDigitalActionHandle( _string_ actionName )**
-- Get the handle of the specified digital action.
+- Int - Get the handle of the specified digital action. Returns the handle ID.
 
 **getDigitalActionOrigins( _int_ controllerHandle, _int_ actionSetHandle, _int_ digitalActionHandle )**
-- Get the origin(s) for an analog action within an action.
+- Array - Get the origin(s) for an analog action within an action.
 
 **getGamepadIndexForController( _int_ controllerHandle )**
-- Returns the associated gamepad index for the specified controller.
+- Int - Returns the associated gamepad index for the specified controller.
 
 **getMotionData( _int_ controllerHandle )**
-- Returns raw motion data for the specified controller.
+- Dictionary - Returns raw motion data for the specified controller; contains rotQuatX, rotQuatY, rotQuatZ, rotQuatW, posAccelX, posAccelY, posAccelZ, rotVelX, rotVelY, and rotVelZ.
 
 **init()**
-- Start SteamControllers interface.
+- Bool - Start SteamControllers interface. Returns true/false.
 
 **runFrame()**
-- Syncronize controllers.
+- Void - Syncronize controllers.
 
 **showBindingPanel( _int_ controllerHandle )**
-- Invokes the Steam overlay and brings up the binding screen.
+- Bool - Invokes the Steam overlay and brings up the binding screen. Returns true/false.
 
 **shutdown()**
-- Stop SteamControllers interface.
+- Bool -Stop SteamControllers interface. Returns true/false.
 
 **triggerVibration( _int_ controllerHandle, _int_ leftSpeed, _int_ rightSpeed )**
-- Trigger a vibration event on supported controllers.
+- Void - Trigger a vibration event on supported controllers.
 
 ***
 
