@@ -152,56 +152,191 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 ### Friends
 
-**getFriendCount()**
-- Get the number of friends the user has.
-
 **getPersonaName()**
-- Get the user's Steam username.
+- String - Get the user's Steam username.
+
+**setPersonaName( _string_ name )**
+- Void - Sets the player name, stores it on the server and publishes the changes to all friends who are online.
+
+**getPersonaState()**
+- Int - Gets the status of the current user.
+
+**getFriendCount()**
+- Int - Get the number of friends the user has.
+
+**getFriendByIndex( _int_ friendNum, _int_ friendFlags )**
+- Int - Returns the Steam ID of a user.
+
+**getFriendRelationship( _int_ steamID )**
+- Int - Returns a relationship to a user.
+
+**getFriendPersonaState( _int_ steamID )**
+- Int - Returns the current status of the specified user.
 
 **getFriendPersonaName( _int_ steamID )**
-- Get the given user's Steam username.
+- String - Get the given user's Steam username.
 
-**setGameInfo( _string_ server key, _string_ server value )**
-- Set the game information in Steam; used in 'View Game Info'. Must be set as a key/value pair; multiple may be set.
+**getFriendGamePlayed( _int_ steamID )**
+- Bool - Returns true if the friend is actually in game and fills in pFriendGameInfo with an extra details. 
 
-**clearGameInfo()**
-- Clear the game information in Steam; used in 'View Game Info'.
+**getFriendPersonaNameHistory( _int_ steamID, _int_ nameHistory )**
+- String - Accesses old friends names; returns an empty string when there are no more items in the history.
 
-**inviteFriend( _int_ steamID, _string_ connection )**
-- Invite friend to current game/lobby.  Connection string is usually an IP address and port.
+**getFriendSteamLevel( _int_ steamID )**
+- Int - Get friend's steam level, obviously.
 
-**setPlayedWith( _int_ steamID )**
-- Set player as 'Played With' for current game.
+**getPlayerNickname( _int_ steamID )**
+- String - Returns nickname the current user has set for the specified player. Returns NULL if the no nickname has been set for that player.
 
-**getRecentPlayers()**
-- Get list of players user has recently played game with.
+** hasFriend( _int_ steamID, _int_ friendFlags )**
+- Bool - Returns true if the specified user meets any of the criteria specified in iFriendFlags.
 
-**getFriendAvatar( _int_ size )**
-- Get player's avatar.
+**downloadClanActivityCounts( _int_ clanID, _int_ clansToRequest )**
+- Void - For clans a user is a member of, they will have reasonably up-to-date information, but for others you'll have to download the info to have the latest.
+
+**getFriendCountFromSource( _int_ clansID )**
+- Int - Iterators for getting users in a chat room, lobby, game server or clan.
+
+**getFriendFromSourceByIndex( _int_ sourceID, _int_ friendNum )**
+- Int - Returns true if the local user can see that steamIDUser is a member or in steamIDSource.
+
+**isUserInSource( _int_ steamID, _int_ sourceID )**
+- Bool - Returns true if the local user can see that steamIDUser is a member or in steamIDSource.
+
+**setInGameVoiceSpeaking( _int_ steamID, _bool_ speaking )**
+- Void - User is in a game pressing the talk button (will suppress the microphone for all voice comms from the Steam friends UI).
 
 **activateGameOverlay( _string_ dialog )**
-- Activates the overlay with optional dialog to open the following: "Friends", "Community", "Players", "Settings", "OfficialGameGroup", "Stats", "Achievements", "LobbyInvite".
+- Void - Activates the overlay with optional dialog to open the following: "Friends", "Community", "Players", "Settings", "OfficialGameGroup", "Stats", "Achievements", "LobbyInvite".
 
 **activateGameOverlayToUser( _string_ url, _int_ steamID )**
-- Activates the overlay to the following: "steamid", "chat", "jointrade", "stats", "achievements", "friendadd", "friendremove", "friendrequestaccept", "friendrequestignore".
+- Void - Activates the overlay to the following: "steamid", "chat", "jointrade", "stats", "achievements", "friendadd", "friendremove", "friendrequestaccept", "friendrequestignore".
 
 **activateGameOverlayToWebPage( _string_ url )**
-- Activates the overlay with specified web address.
+- Void - Activates the overlay with specified web address.
 
 **activateGameOverlayToStore( _int_ appID )**
-- Activates the overlay with the application/game Steam store page.
+- Void - Activates the overlay with the application/game Steam store page.
+
+**setPlayedWith( _int_ steamID )**
+- Void - Set player as 'Played With' for current game.
 
 **activateGameOverlayInviteDialog( _int_ steamID )**
-- Activates game overlay to open the invite dialog. Invitations will be sent for the provided lobby.
+- Void - Activates game overlay to open the invite dialog. Invitations will be sent for the provided lobby.
+
+**getSmallFriendAvatar( _int_ steamID )**
+- Int - Gets the small (32x32) avatar of the current user, which is a handle to be used in GetImageRGBA(), or 0 if none set.
+
+**getMediumFriendAvatar( _int_ steamID )**
+- Int - Gets the medium (64x64) avatar of the current user, which is a handle to be used in GetImageRGBA(), or 0 if none set.
+
+**getLargeFriendAvatar( _int_ steamID )**
+- Int - Gets the large (184x184) avatar of the current user, which is a handle to be used in GetImageRGBA(), or 0 if none set.
+
+**requestUserInformation( _int_ steamID, _bool_ requireNameOnly )**
+- Bool - Requests information about a user - persona name & avatar; if bRequireNameOnly is set, then the avatar of a user isn't downloaded.
+
+**requestClanOfficerList( _int_ clanID )**
+- Void - Requests information about a clan officer list; when complete, data is returned in ClanOfficerListResponse_t call result.
+
+**getClanOwner( _int_ clanID )**
+- Int - Returns the steamID of the clan owner.
+
+**getClanOfficerCount( _int_ clanID )**
+- Int - Returns the number of officers in a clan (including the owner).
+
+**getClanOfficerByIndex( _int_ clanID, _int_ officer )**
+- Int - Returns the steamID of a clan officer, by index, of range [0,GetClanOfficerCount).
+
+**getUserRestrictions()**
+- Int - If current user is chat restricted, he can't send or receive any text/voice chat messages. The user can't see custom avatars. But the user can be online and send/recv game invites.
+
+**setRichPresence( _string_ key, _string_ value)**
+- Bool - Set the game information in Steam; used in 'View Game Info'
+
+**clearRichPresence()**
+- Void - Clear the game information in Steam; used in 'View Game Info'.
+
+**getFriendRichPresence( _int_ friendID, _string_ key )**
+- String - Get a Rich Presence value from a specified friend (typically only used for debugging).
+
+**getFriendRichPresenceKeyCount( _int_ friendID )**
+- Int - Gets the number of Rich Presence keys that are set on the specified user.
+
+**getFriendRichPresenceKeyByIndex( _int_ friendID, _int_ key )**
+- String - Returns an empty string ("") if the index is invalid or the specified user has no Rich Presence data available.
+
+**requestFriendRichPresence( _int_ friendID )**
+- Void - Requests rich presence for a specific user.
+
+**inviteUserToGame(int steamID, const String& connectString)**
+- Bool - Invite friend to current game/lobby. Returns true/false.
+
+**joinClanChatRoom(int clanID)**
+- Void - Allows the user to join Steam group (clan) chats right within the game.
+
+**leaveClanChatRoom( _int_ clanID )**
+- Bool - Leaves a Steam group chat that the user has previously entered with JoinClanChatRoom. Returns true/false.
+
+**getClanChatMemberCount( _int_ clanID)**
+- Int - Get the number of users in a Steam group chat.
+
+**getChatMemberByIndex( _int_ clanID, _int_ user )**
+- Int - Gets the Steam ID at the given index in a Steam group chat.
+
+**sendClanChatMessage( _int_ chatID, _string_ text )**
+- Bool - Sends a message to a Steam group chat room. Return true/false depending on success.
+
+**isClanChatAdmin( _int_ chatID, _int_ steamID )**
+- Bool - Checks if a user in the Steam group chat room is an admin.
+
+**isClanChatWindowOpenInSteam( _int_ chatID )**
+- Bool - Checks if the Steam Group chat room is open in the Steam UI.
+
+**openClanChatWindowInSteam( _int_ chatID )**
+- Bool - Opens the specified Steam group chat room in the Steam UI. Returns true/false depending on success.
+
+**closeClanChatWindowInSteam( _int_ chatID )**
+- Bool - Closes the specified Steam group chat room in the Steam UI. Returns true/false depending on success.
+
+**setListenForFriendsMessages( _bool_ intercept )**
+- Bool - Listens for Steam friends chat messages. Returns true/false if there is a message.
+
+**replyToFriendMessage( _int_ steamID, _string_ message )**
+- Bool - Sends a message to a Steam friend. Returns true/false depending on success.
+
+**getFollowerCount( _int_ steamID )**
+- Void - Gets the number of users following the specified user.
+
+**isFollowing( _int_ steamID )**
+- Void - Checks if the current user is following the specified user.
+
+**enumerateFollowingList( _int_ startIndex )**
+- Void - Gets the list of users that the current user is following.
+
+**isClanPublic( _int_ clanID )**
+- Bool - Checks if the Steam group is public. Returns true/false.
+
+**isClanOfficialGameGroup( _int_ clanID )**
+- Bool - Checks if the Steam group is an official game group/community hub. Returns true/false.
+
+**getRecentPlayers()**
+- Array - Get list of players user has recently played game with; contains id, name, time, and status.
+
+**getFriendAvatar( _int_ size )**
+- Void - Get player's avatar.
+
+**drawAvatar( _int_ size, _int_ buffer )**
+- Image - Draw the given avatar.
+
+**getUserFriendsGroups()**
+- Array - Get list of friends groups (tags) the user has created. This is not to be confused with Steam groups. Contains id, name, and members.
 
 **getUserSteamGroups()**
-- Get list of user's Steam groups; a mix of different Steamworks API group functions.
+- Array - Get list of user's Steam groups; a mix of different Steamworks API group functions. Contains id, name, and tag.
 
 **getUserSteamFriends()**
-- Get a list of user's Steam friends; a mix of different Steamworks API friend functions.
-
-**activateGameOverlayInviteDialog( _int_ steamID )**
-- Activates game overlay to open the invite dialog. Invitations will be sent for the provided lobby.
+- Array - Get a list of user's Steam friends; a mix of different Steamworks API friend functions. Contains id, name, and status.
 
 ***
 
