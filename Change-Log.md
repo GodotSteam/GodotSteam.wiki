@@ -75,6 +75,13 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 3 Module
 
+**Version 2.8.1 Changes**
+- Added: additional missing lobby signals
+- Fixed: various lobby functions due to incorrect Steam lobby ID
+- Fixed: some bind methods
+- Fixed: config.py still using env
+- Fixed: location of core Godot includes
+
 **Version 2.8.0 Changes**
 - Added: all remaining matchmaking functions
 - Added: all remaining friend functions
