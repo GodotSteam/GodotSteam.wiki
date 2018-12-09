@@ -520,7 +520,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 ### User Statistics
 
 **getAchievement( _string_ name )**
--Return true/false if use has given achievement. Must be name given in Steamworks backend.
+- Dictionary with success (true/false) and if the achievement was earned (true/false). Must be name given in Steamworks backend.
 
 **getStatInt( _string_ name )**
 - Get the value of an integer statistic. Must be name given in Steamworks backend.
