@@ -1,64 +1,152 @@
-Here is a list of all the signals available in the GodotSteam module.
+Here is a list of all the signals available in the GodotSteam module.  These are primarily Steam callbacks and require you to run Steam.run_callbacks() in your process() function.
 
 ***
 
-**_lobby_created**
-- Signal the lobby has been created.
+**file_details_result**
+- Signals when the file details are acquired.
+- Returns result (int), file size, file hash, flags (int).
 
-**_lobby_joined**
-- Signal that lobby has been joined.
+**join_requested**
+- Signals that a game/lobby join has been requested.
+- Returns the Steam ID of the game/lobby and the connection string containing the IP and port.
 
-**_lobby_invite**
-- Signal that a lobby invite was sent.
+**avatar_loaded**
+- _Currently does not work in Godot 3!_
+- Signals that the avatar has been loaded.
+- Returns the avatar size and avatar to be loaded as an image.
 
-**_join_requested**
-- Signal a game/lobby join has been requested.
+**name_changed**
+- Signals that the user's persona name was changed successfully.
+- Returns Steam success, local success, and result (int).
 
-**_avatar_loaded**
-- _Currently not functional in Godot 3 branch_
-- Signal that the avatar has been loaded.
+**clan_activity_downloaded**
+- Signals that clan activity has been downloaded and is ready to view.
+- Returns a dictionary containing online (int), in-game (int), and chatting (int).
 
-**_number_of_current_players**
-- Signal number of current players (online + offline).
+**request_clan_officer_list**
+- Signals that a list of clan officers is available to view.
+- Returns a message of how many officers there are and a dictionary list of their names and IDs.
 
-**_leaderboard_loaded**
-- Signal a leaderboard has been loaded or has failed.
+**friend_rich_presence_update**
+- Signals that a friend's rich presence has been updated.
+- Returns their Steam ID and App ID.
 
-**_leaderboard_uploaded**
-- Signal a leaderboard entry has been uploaded.
+**join_clan_chat_complete**
+- Signals a clan chat has been joined.
+- Returns the chat ID and the response (int).
 
-**_leaderboard_entries_loaded**
-- Signal leaderboard entries are downloaded.
+**connected_clan_chat_message**
+- Signals a clan message has been received.
+- Returns a dictionary containing the success and, if successful, the message, type (int), and user ID of the chatter.
 
-**_overlay_toggled**
-- Signal when overlay is triggered.
+**connected_chat_join**
+- Signals a user has joined a clan chat.
+- Returns the chat ID and their Steam ID.
 
-**_low_power**
-- Signal when battery power is running low, less than 10 minutes left.
+**connected_chat_leave**
+- Signals a user has left a clan chat.
+- Returns the chat ID, their Steam ID, if they were kicked, and if they were dropped.
 
-**_server_connected**
-- When connected to a server.
+**get_follower_count**
+- Signals the followers count has been acquired.
+- Returns the result (int), the user's Steam ID, and the follower count.
 
-**_server_disconnected**
-- When disconnected from a server.
+**is_following**
+- Signals the response to whether the given users is following.
+- Returns the result (int), the user's Steam ID, and if they are following or not.
 
-**_dlc_installed**
-- Posted after the user gains ownership of DLC & that DLC is installed.
+**enumerate_following_list**
+- Signals the following list is ready to view.
+- Returns a message of how many followers there are and a dictionary list of the IDs.
 
-**_get_auth_session_ticket_response**
-- Response from getAuthSessionTicket.
+**lobby_match_list**
+- Signal for the list of matching lobbies.
+- Returns an array of lobby IDs.
 
-**_validate_auth_ticket_response**
-- Called when an authentication ticket has been validated.
+**lobby_game_created**
+- Signal when a lobby game is created.
+- Returns the lobby ID, the server ID (if applicable), the IP, and the port.
 
-**_screenshot_ready**
-- A screenshot has been requested by the user.
+**lobby_message_received**
+- Signal when a lobby chat message is received.
+- Returns the message only.
 
-**_user_stats_received**
-- User stats are ready.
+**number_of_current_players**
+- Signals the current number of players.
+- Returns if successful or not and the number of players.
 
-**_global_achievement_percentages_ready**
-- Global achievements percentages are ready.
+**leaderboard_loaded**
+- Signal that a leaderboard has been loaded for view.
+- Returns the handle and number found.
 
-**_user_achievement_icon_fetched**
-- Result of an achievement icon that has been fetched.
+**leaderboard_uploaded**
+- Signals that a leaderboard entry was uploaded.
+- Returns success, the score, the score changed, new global rank, and previous global rank.
+
+**leaderboard_entries_loaded**
+- Signals that leaderboard entries are loaded.
+- Returns no data, just fires.
+
+**overlay_toggled**
+- Signals when the overlay is triggered.
+- Return true/false.
+
+**low_power**
+- Signals when battery power is running low; less than 10 minutes left.
+- Returns power (int).
+
+**lobby_created**
+- Signal that a lobby has been created.
+- Returns the result (int) and lobby ID.
+
+**lobby_joined**
+- Signals that a lobby has been joined.
+- Returns the lobby ID, permissions (int), if it is locked, and response (int).
+
+**lobby_invite**
+- Signals that a lobby invite was sent.
+- Returns the inviter's Steam ID, the lobby ID, and the game ID.
+
+**connection_changed**
+- Signals a server has a connection change.
+- Returns true if connected and false if disconnected.
+
+**dlc_installed**
+- Signals aftera  user gains ownership of DLC and that DLC is installed.
+- Returns the app ID.
+
+**get_auth_session_ticket_response**
+- Signals from getAuthSessionTicket.
+- Returns the auth ticket and result (int).
+
+**validate_auth_ticket_response**
+- Signal sent when an auth ticket is validated.
+- Returns the auth ID, response (int), and owner ID.
+
+**screenshot_ready**
+- Signal when a screenshot has been requested.
+- Returns the handle and result (int).
+
+**user_stats_received**
+- Signals that user statistics are ready.
+- Returns the game ID, the result (int), and user's Steam ID.
+
+**user_achievement_icon_fetched**
+- Signals the result of an achievement icon being acquired.
+- Returns the game ID, the achievement name, if it was achieved, and the icon handle.
+
+**global_achievement_percentages_ready**
+- Signals that the global achievement percentages have been acquired.
+- Returns the game ID and result (int).
+
+**workshop_item_created**
+- Signals a workshop item has been created.
+- Returns the result (int), file ID, and if the TOS has been accepted.
+
+**workshop_item_updated**
+- Signals a workshop item has been updated.
+- Returns the result (int) and if the TOS has been accepted.
+
+**workshop_item_installed**
+- Signals when a workshop item has been installed or updated.
+- Returns the app ID and file ID.
