@@ -342,17 +342,104 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 ### Matchmaking
 
-**createLobby( _int_ lobby type, _int_ max members )**
+**getFavoriteGames()**
+- Get an array of the user's favorite game servers.
+
+**addFavoriteGame( _int_ appID, _int_ ip, _int_ port, _int_ queryPort, _int_ flags, _int_ lastPlayed )**
+- Adds the game server to the local list; updates the time played of the server if it already exists in the list.
+
+**removeFavoriteGame( _int_ appID, _int_ ip, _int_ port, _int_ queryPort, _int_ flags )**
+- Removes the game server from the local storage; returns true if one was removed.
+
+**requestLobbyList()**
+- Get a list of relevant lobbies.
+
+**addRequestLobbyListStringFilter( _string_ keyToMatch, _string_ valueToMatch, _int_ comparisonType )**
+- Adds a string comparison filter to the next RequestLobbyList call.
+
+**addRequestLobbyListNumericalFilter( _string_ keyToMatch, _int_ valueToMatch, _int_ comparisonType )**
+- Adds a numerical comparison filter to the next RequestLobbyList call.
+
+**addRequestLobbyListNearValueFilter( _string_ keyToMatch, _int_ valueToBeCloseTo )**
+- Returns results closest to the specified value. Multiple near filters can be added, with early filters taking precedence.
+
+**addRequestLobbyListFilterSlotsAvailable( _int_ slotsAvailable )**
+- Returns only lobbies with the specified number of slots available.
+
+**addRequestLobbyListDistanceFilter( _int_ distanceFilter )**
+- Sets the distance for which we should search for lobbies (based on users IP address to location map on the Steam backed).
+
+**addRequestLobbyListResultCountFilter( _int_ maxResults )**
+- Sets how many results to return, the lower the count the faster it is to download the lobby results & details to the client.
+
+**createLobby( _int_ lobbyType, _int_ maxMembers )**
 - Create a lobby on the Steam servers, if private the lobby will not be returned by any RequestLobbyList() call.
 
-**joinLobby( _int_ lobby ID )**
+**joinLobby( _int_ steamIDLobby )**
 - Join an existing lobby.
 
-**leaveLobby( _int_ lobby ID )**
+**leaveLobby( _int_ steamIDLobby )**
 - Leave a lobby, this will take effect immediately on the client side, other users will be notified by LobbyChatUpdate_t callback.
 
-**inviteUserToLobby( _int_ lobby ID, _int_ steamID )**
+**inviteUserToLobby( _int_ steamIDLobby, _int_ steamIDInvitee )**
 - Invite another user to the lobby, the target user will receive a LobbyInvite_t callback, will return true if the invite is successfully sent, whether or not the target responds.
+
+**getNumLobbyMembers( _int_ steamIDLobby )**
+- Lobby iteration, for viewing details of users in a lobby.
+
+**getLobbyMemberByIndex( _int_ steamIDLobby, _int_ member )**
+- Returns the CSteamID of a user in the lobby.
+
+**getLobbyData( _int_ steamIDLobby, _string_ key )**
+- Get data associated with this lobby.
+
+**setLobbyData( _int_ steamIDLobby, _string_ key, _string_ value )**
+- Sets a key/value pair in the lobby metadata.
+
+**getLobbyDataByIndex( _int_ steamIDLobby )**
+- Get lobby data by the lobby's ID
+
+**deleteLobbyData( _int_ steamIDLobby, _string_ key )**
+- Removes a metadata key from the lobby.
+
+**getLobbyMemberData( _int_ steamIDLobby, _int_ steamIDUser, _string_ key )**
+- Gets per-user metadata for someone in this lobby.
+
+**setLobbyMemberData( _int_ steamIDLobby, _string_ key, _string_ value )**
+- Sets per-user metadata (for the local user implicitly).
+
+**sendLobbyChatMsg( _int_ steamIDLobby, _string_ messageBody )**
+- Broadcasts a chat message to the all the users in the lobby.
+
+**requestLobbyData( _int_ steamIDLobby )**
+- Refreshes metadata for a lobby you're not necessarily in right now.
+
+**setLobbyGameServer( _int_ steamIDLobby, _string_ serverIP, _int_ serverPort, _int_ steamIDGameServer )**
+- Sets the game server associated with the lobby.
+
+**getLobbyGameServer( _int_ steamIDLobby )**
+- Returns the details of a game server set in a lobby - returns false if there is no game server set, or that lobby doesn't exist.
+
+**setLobbyMemberLimit( _int_ steamIDLobby, _int_ maxMembers )**
+- Set the limit on the # of users who can join the lobby.
+
+**getLobbyMemberLimit( _int_ steamIDLobby )**
+- Returns the current limit on the # of users who can join the lobby; returns 0 if no limit is defined.
+
+**setLobbyType( _int_ steamIDLobby, _int_ eLobbyType )**
+- Updates which type of lobby it is.
+
+**setLobbyJoinable( _int_ steamIDLobby, _bool_ joinable )**
+- Sets whether or not a lobby is joinable - defaults to true for a new lobby.
+
+**getLobbyOwner( _int_ steamIDLobby )**
+- Returns the current lobby owner.
+
+**setLobbyOwner( _int_ steamIDLobby, _int_ steamIDNewOwner )**
+- Changes who the lobby owner is.
+
+**setLinkedLobby( _int_ steamIDLobby, _int_ steamIDLobbyDependent )**
+- Link two lobbies for the purposes of checking player compatibility.
 
 ***
 
