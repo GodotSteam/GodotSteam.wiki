@@ -75,6 +75,10 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 3 Module
 
+**Version 2.8.2 Changes**
+- Fixed: Linux not compiling correctly with new Friends and Matchmaking updates
+- Fixed: various Friends functions not providing correct data
+
 **Version 2.8.1 Changes**
 - Added: additional missing lobby signals
 - Fixed: various lobby functions due to incorrect Steam lobby ID
