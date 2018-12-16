@@ -131,6 +131,14 @@ Here is a list of all the signals available in the GodotSteam module.  These are
 - Signals that user statistics are ready.
 - Returns the game ID, the result (int), and user's Steam ID.
 
+**user_stats_stored**
+- Signals that user statistics have been sent to Steam and stored successfully
+- Returns the game ID and the result (int).
+
+**user_achievements_stored**
+- Signals that the given user achievement has been sent to Steam and stored successfully. NOTE: it will only fire if the achievement has not been unlocked / achieved prior, with exception of percentage based achievements.
+- Returns the game ID, achievement group, achievement name, current progress (int), and maximum progress (int).
+
 **user_achievement_icon_fetched**
 - Signals the result of an achievement icon being acquired.
 - Returns the game ID, the achievement name, if it was achieved, and the icon handle.
