@@ -185,9 +185,9 @@ The change log for the repository. Since the change logs start well after the pr
 ## Server
 
 **Version 0.0.3**
-- Removed: depreciated signal _client_Achieve_Status.
-- Removed: depreciated signal _gameplay_Stats.
-- Removed: depreciated signal _reputation.
+- Removed: depreciated signal _client_Achieve_Status
+- Removed: depreciated signal _gameplay_Stats
+- Removed: depreciated signal _reputation
 
 **Version 0.0.2**
 - Added: all of the result enums
