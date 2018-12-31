@@ -188,7 +188,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **getPlayerNickname( _int_ steamID )**
 - String - Returns nickname the current user has set for the specified player. Returns NULL if the no nickname has been set for that player.
 
-** hasFriend( _int_ steamID, _int_ friendFlags )**
+**hasFriend( _int_ steamID, _int_ friendFlags )**
 - Bool - Returns true if the specified user meets any of the criteria specified in iFriendFlags.
 
 **downloadClanActivityCounts( _int_ clanID, _int_ clansToRequest )**
