@@ -59,6 +59,10 @@ Here is a list of all the signals available in the GodotSteam module.  These are
 - Signals the following list is ready to view.
 - Returns a message of how many followers there are and a dictionary list of the IDs.
 
+**persona_state_change**
+- Signals when a user's persona has changed.
+- Returns the user's Steam ID and what has changed as a flag (int).
+
 **lobby_match_list**
 - Signal for the list of matching lobbies.
 - Returns an array of lobby IDs.
