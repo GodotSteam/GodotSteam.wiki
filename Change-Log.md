@@ -76,7 +76,7 @@ The change log for the repository. Since the change logs start well after the pr
 ## Godot 3 Module
 
 **Version 2.8.3 Changes**
-- Added persona_state_change callback
+- Added: persona_state_change callback
 - Changed: dictionary term 'ret' to 'success' in getImageRGBA and getImageSize
 - Changed: dictionary term 'buf' to 'buffer' in getImageRGBA
 - Changed: getFriendAvatar to getPlayerAvatar
