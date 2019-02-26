@@ -323,11 +323,12 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **getRecentPlayers()**
 - Array - Get list of players user has recently played game with; contains id, name, time, and status.
 
-**getFriendAvatar( _int_ size )**
+**getPlayerAvatar( _int_ size, _int_ steamID )**
 - Void - Get player's avatar.
 
 **drawAvatar( _int_ size, _int_ buffer )**
 - Image - Draw the given avatar.
+- _This has been removed in Godot 3_
 
 **getUserFriendsGroups()**
 - Array - Get list of friends groups (tags) the user has created. This is not to be confused with Steam groups. Contains id, name, and members.
