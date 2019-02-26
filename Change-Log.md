@@ -77,9 +77,11 @@ The change log for the repository. Since the change logs start well after the pr
 
 **Version 2.8.3 Changes**
 - Added: persona_state_change callback
+- Added: additional user statistics and achievement signals
 - Changed: dictionary term 'ret' to 'success' in getImageRGBA and getImageSize
 - Changed: dictionary term 'buf' to 'buffer' in getImageRGBA
 - Changed: getFriendAvatar to getPlayerAvatar
+- Changed: minor notations
 - Fixed: lots of fixes by marcelofg55
 - Fixed: getImageRGBA
 - Fixed: linker issue with Linux not looking in local directory for libsteam_api.so
