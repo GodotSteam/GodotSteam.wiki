@@ -75,18 +75,20 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 3 Module
 
-**Version 2.8.3 Changes**
+**Version 2.8.4 Changes**
 - Added: persona_state_change callback
 - Added: additional user statistics and achievement signals
 - Changed: dictionary term 'ret' to 'success' in getImageRGBA and getImageSize
 - Changed: dictionary term 'buf' to 'buffer' in getImageRGBA
 - Changed: getFriendAvatar to getPlayerAvatar
-- Changed: minor notations
 - Fixed: lots of fixes by marcelofg55
 - Fixed: getImageRGBA
-- Fixed: linker issue with Linux not looking in local directory for libsteam_api.so
 - Fixed: getDownloadedLeaderboardEntry returning wrong SteamID by marcelofg55
 - Removed: drawAvatar
+
+**Version 2.8.3 Changes**
+- Changed: minor notations
+- Fixed: linker issue with Linux not looking in local directory for libsteam_api.so
 
 **Version 2.8.2 Changes**
 - Fixed: Linux not compiling correctly with new Friends and Matchmaking updates
