@@ -78,7 +78,7 @@ The change log for the repository. Since the change logs start well after the pr
 **Version 2.8.4 Changes**
 - Added: persona_state_change callback
 - Added: additional user statistics and achievement signals
-- Added: _join_game_requested by Fischer96
+- Added: join_game_requested by Fischer96
 - Changed: dictionary term 'ret' to 'success' in getImageRGBA and getImageSize
 - Changed: dictionary term 'buf' to 'buffer' in getImageRGBA
 - Changed: getFriendAvatar to getPlayerAvatar
