@@ -29,6 +29,6 @@ The server code is currently experimental and will be folder into the normal mod
 To get the most out of the wrapper you'll want to be logged into your Steam client if testing your game or any scenes. Please note that if you are not logged into Steam when you try to run your project from the editor, the game will crash immediately.
 
 ### Want To Help?
-Considering the size of the Steamworks API, it will take me a long time to port over all the functions. Though I've started with the most common and useful ones.  Feel free to fork and make pull requests for any corrections or additions you make.
+Considering the size of the Steamworks API, it will take me a fair amount time to port over all the functions; though I've started with the most common and useful ones.  Feel free to fork and make pull requests for any corrections or additions you make.
 
-Additionally you can donate to the project on either Patreon or [Paypal]().
+Additionally you can donate to the project on either [Patreon](https://patreon.com/coaguco) or [Paypal](https://www.paypal.me/sithlordkyle).
