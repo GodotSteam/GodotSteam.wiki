@@ -7,8 +7,12 @@ Here is a list of all the signals available in the GodotSteam module.  These are
 - Returns result (int), file size, file hash, flags (int).
 
 **join_requested**
-- Signals that a game/lobby join has been requested.
+- Signals that a lobby join has been requested.
 - Returns the Steam ID of the user requesting and the lobby ID.
+
+**join_games_requested**
+- Signals that a game join has been requested.
+- Returns the Steam ID of the user requesting and the connection string used to join the game.
 
 **avatar_loaded**
 - _Currently does not work in Godot 3!_
