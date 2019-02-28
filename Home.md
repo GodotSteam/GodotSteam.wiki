@@ -30,3 +30,5 @@ To get the most out of the wrapper you'll want to be logged into your Steam clie
 
 ### Want To Help?
 Considering the size of the Steamworks API, it will take me a long time to port over all the functions. Though I've started with the most common and useful ones.  Feel free to fork and make pull requests for any corrections or additions you make.
+
+Additionally you can donate to the project on either Patreon or [Paypal]().
