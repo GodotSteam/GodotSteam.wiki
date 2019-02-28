@@ -269,10 +269,10 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **requestFriendRichPresence( _int_ friendID )**
 - Void - Requests rich presence for a specific user.
 
-**inviteUserToGame(int steamID, const String& connectString)**
+**inviteUserToGame( _int_ steamID, _string_ connectString )**
 - Bool - Invite friend to current game/lobby. Returns true/false.
 
-**joinClanChatRoom(int clanID)**
+**joinClanChatRoom( _int_ clanID )**
 - Void - Allows the user to join Steam group (clan) chats right within the game.
 
 **leaveClanChatRoom( _int_ clanID )**
