@@ -8,12 +8,12 @@ Here is a list of all the signals available in the GodotSteam module.  These are
 
 **join_requested**
 - Signals that a game/lobby join has been requested.
-- Returns the Steam ID of the game/lobby and the connection string containing the IP and port.
+- Returns the Steam ID of the user requesting and the lobby ID.
 
 **avatar_loaded**
 - _Currently does not work in Godot 3!_
 - Signals that the avatar has been loaded.
-- Returns the avatar size and avatar to be loaded as an image.
+- Returns the Steam ID associated with the user, the avatar size, and avatar buffer data to be loaded as an image.
 
 **name_changed**
 - Signals that the user's persona name was changed successfully.
