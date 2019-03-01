@@ -176,6 +176,8 @@ The change log for the repository. Since the change logs start well after the pr
 ***
 
 ## GodotSteam Minimal (Godot 2 and 3)
+**Version 1.0.1**
+- Fixed: Linux version now looks for libsteam_api.so in local directory
 
 **Version 1.0.0**
 - Added: all the basic functions for Steamworks
