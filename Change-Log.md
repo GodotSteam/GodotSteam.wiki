@@ -2,6 +2,20 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 
+**Version 1.9.2 Changes**
+- Added: persona_state_change callback
+- Changed: getFriendAvatar to getPlayerAvatar
+- Changed: avatar_loaded now sends back Steam ID of avatar by avencherus
+- Fixed: issue with avatar and Steam ID on Linux compile
+- Fixed: join_requested signal by Fischer96 (requires further work)
+
+**Version 1.9.1 Changes**
+- Added: additional user statistics and achievement signals
+- Changed: minor notations
+- Fixed: Linux not compiling correctly with new Friends and Matchmaking updates
+- Fixed: various Friends functions not providing correct data
+- Fixed: missing bind methods for integers
+
 **Version 1.9.0 Changes**
 - Added: all remaining matchmaking functions
 - Added: all remaining friend functions
