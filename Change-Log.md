@@ -2,12 +2,22 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 3.1 Module
 
+**Version 1.0.1 Changes**
+- Added: Networking functionality, thanks to Antokolos
+- Changed: linked against Steamworks 1.44
+- Fixed: leaderboard_uploaded returning false no matter what
+
 **Version 1.0.0 Changes**
 - First version of release
 
 ***
 
 ## Godot 3 Module
+
+**Version 2.8.5 Changes**
+- Added: Networking functions; courtesy of Antokolos
+- Changed: linked against Steamworks 1.44
+- Fixed: leaderboard_uploaded always returning false even when successful
 
 **Version 2.8.4 Changes**
 - Added: persona_state_change callback
@@ -111,6 +121,11 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## Godot 2 Module
 
+**Version 1.9.3 Changes**
+- Added: networking functions, big thanks to Antokolos
+- Changed: linked against Steamworks 1.44
+- Fixed: issue with leaderboard upload returning false no matter what
+
 **Version 1.9.2 Changes**
 - Added: persona_state_change callback
 - Changed: getFriendAvatar to getPlayerAvatar
@@ -196,7 +211,11 @@ The change log for the repository. Since the change logs start well after the pr
 
 ***
 
-## GodotSteam Minimal (Godot 2 and 3)
+## GodotSteam Minimal (Godot 2.x and 3.x)
+**Version 1.0.2**
+- Added: leaderboard functionality
+- Changed: linked against Steamworks 1.44
+
 **Version 1.0.1**
 - Fixed: Linux version now looks for libsteam_api.so in local directory
 
