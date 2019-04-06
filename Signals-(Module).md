@@ -166,3 +166,11 @@ Here is a list of all the signals available in the GodotSteam module.  These are
 **workshop_item_installed**
 - Signals when a workshop item has been installed or updated.
 - Returns the app ID and file ID.
+
+**p2p_session_request**
+- Signals when a user sends a packet.
+- Returns the remote Steam ID.
+
+**p2p_session_connect_fail**
+- Signals when a user sends a packet but it fails.
+- Returns the remote Steam ID and failure reason.
