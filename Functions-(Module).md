@@ -472,6 +472,34 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 ***
 
+### Networking
+
+**acceptP2PSessionWithUser( _int_ steamIDRemote )**
+- This allows the game to specify accept an incoming packet.
+
+**allowP2PPacketRelay( _bool_ allow )**
+- Allow or disallow P2P connections to fall back to being relayed through the Steam servers if a direct connection or NAT-traversal cannot be established.
+
+**closeP2PChannelWithUser( _int_ steamIDRemote, _int_ channel )**
+- Closes a P2P channel when you're done talking to a user on the specific channel.
+
+**closeP2PSessionWithUser( _int_ steamIDRemote )**
+- This should be called when you're done communicating with a user, as this will free up all of the resources allocated for the connection under-the-hood.
+
+**getP2PSessionState( _int_ steamIDRemote )**
+- Fills out a P2PSessionState_t structure with details about the connection like whether or not there is an active connection.
+
+**getAvailableP2PPacketSize( _int_ channel )**
+- Calls IsP2PPacketAvailable() under the hood, returns the size of the available packet or zero if there is no such packet.
+
+**readP2PPacket( _int_ packet, _int_ channel )**
+- Reads in a packet that has been sent from another user via SendP2PPacket.
+
+**sendP2PPacket( _int_ steamIDRemote, _PoolByteArray_ data, _int_ sendType, _int_ channel )**
+- Sends a P2P packet to the specified user.
+
+***
+
 ### Remote Storage
 
 **fileWrite( _string_ file, _void_ data, _int_ data )**
