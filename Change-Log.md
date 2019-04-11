@@ -6,6 +6,7 @@ The change log for the repository. Since the change logs start well after the pr
 - Added: Networking functionality, thanks to Antokolos
 - Changed: linked against Steamworks 1.44
 - Fixed: leaderboard_uploaded returning false no matter what
+- Fixed: getFriendGamePlayed now responds with correct dictionary of data
 
 **Version 1.0.0 Changes**
 - First version of release
