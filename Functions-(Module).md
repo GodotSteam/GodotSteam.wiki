@@ -177,7 +177,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - String - Get the given user's Steam username.
 
 **getFriendGamePlayed( _int_ steamID )**
-- Bool - Returns true if the friend is actually in game and fills in pFriendGameInfo with an extra details. 
+- Dictionary - If friend is in a valid lobby, it returns a dictionary containing the game ID, IP address, game port, query port, and lobby ID.
 
 **getFriendPersonaNameHistory( _int_ steamID, _int_ nameHistory )**
 - String - Accesses old friends names; returns an empty string when there are no more items in the history.
