@@ -124,6 +124,7 @@ The change log for the repository. Since the change logs start well after the pr
 
 **Version 1.9.3 Changes**
 - Added: networking functions, big thanks to Antokolos
+- Added: compiling flag for Linux and Mac, need for new Steamworks 1.44
 - Changed: linked against Steamworks 1.44
 - Fixed: issue with leaderboard upload returning false no matter what
 
@@ -214,6 +215,7 @@ The change log for the repository. Since the change logs start well after the pr
 
 ## GodotSteam Minimal (Godot 2.x and 3.x)
 **Version 1.0.2**
+- Added: compiling flag for Linux and Mac (Godot 2.x only), need for new Steamworks 1.44
 - Added: leaderboard functionality
 - Changed: linked against Steamworks 1.44
 
