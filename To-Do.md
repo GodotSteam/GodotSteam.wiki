@@ -16,6 +16,7 @@ Here is a short-list of additional things still needed:
 - Make friend flags for hasFriend more simplified.
 - Add in more features from the Steamworks SDK.
 - Finish join_requested callback/signal, rename it to join_lobby_requested, and add join_game_requested callback/signal
+- Add in-engine documentation
 
 **GDNative**
 - Re-work everything for newest NativeScript / GDNative.
