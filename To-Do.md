@@ -17,6 +17,7 @@ Here is a short-list of additional things still needed:
 - Add in more features from the Steamworks SDK.
 - Finish join_requested callback/signal, rename it to join_lobby_requested, and add join_game_requested callback/signal
 - Add in-engine documentation
+- Break module into SteamApps.cpp, SteamFriends.cpp, SteamUsers.cpp, etc.to closer mirror SDK
 
 **GDNative**
 - Re-work everything for newest NativeScript / GDNative.
