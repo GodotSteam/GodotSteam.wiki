@@ -1,19 +1,22 @@
-The change log for the repository. Since the change logs start well after the project had been going, versioning will be a bit weird!  The Godot 3 version of the module will start a version 2.0.0 as it will eventually replace the Godot 2 version outright.
+The change log for the repository.
 
-## Godot 3.1 Module
+## Godot 3.x Module
 
-**Version 1.0.1 Changes**
-- Added: Networking functionality, thanks to Antokolos
-- Changed: linked against Steamworks 1.44
-- Fixed: leaderboard_uploaded returning false no matter what
-- Fixed: getFriendGamePlayed now responds with correct dictionary of data
-
-**Version 1.0.0 Changes**
-- First version of release
-
-***
-
-## Godot 3 Module
+**Version 3.0 Changes**
+- Added: missing Matchmaking signals/callbacks
+- Added: missing User signals/callbacks
+- Added: missing Utility signals/callbacks
+- Added: join_requested, screenshot_requested callback
+- Changed: merged Godot 3.0.6 into Master branch
+- Changed: callback descriptions updated
+- Changed: organization of cpp and h files for better readability
+- Changed: signal lobby_message_received to lobby_message
+- Changed: server_connect and server_disconnected renamed to steam_server_connect and steam_server_disconnected respectively
+- Changed: leaderboard_loaded, leaderboard_uploaded, and _leaderboard_entries_loaded renamed to leaderboard_find_result, leaderboard_score_uploaded, and leaderboard_scores_downloaded respectively
+- Changed: workshop_item_created, workshop_item_installed, and item_updated renamed to item_created, item_installed, and workshop_item_updated respectively
+- Changed: renamed workshop to UGC to match Steamworks
+- Fixed: addFavoriteGame and getItemInstallInfo functions
+- Removed: connection_changed signal
 
 **Version 2.8.5 Changes**
 - Added: Networking functions; courtesy of Antokolos
