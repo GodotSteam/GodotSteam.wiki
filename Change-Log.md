@@ -258,6 +258,11 @@ The change log for the repository.
 
 ## Server
 
+**Version 1.0.0**
+- Added: missing server functions
+- Removed: remaining depreciated functions
+- Removed: functions not compatible with new networking functions
+
 **Version 0.0.3**
 - Removed: depreciated signal _client_Achieve_Status
 - Removed: depreciated signal _gameplay_Stats
