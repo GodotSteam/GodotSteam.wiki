@@ -20,9 +20,6 @@ Here is a list of all the signals available in the GodotSteam Server module.
 **_client_Kick**
 - Request the game server should kick the user.
 
-**_client_Achieve_Status**
-- Client achievement info.
-
 **_policy_Response**
 - Received when the game server requests to be displayed as secure (VAC protected).  m_bSecure is true if the game server should display itself as secure to users, false otherwise.
 
