@@ -87,19 +87,7 @@ Here is a list of all the functions available in the GodotSteam Server module. M
 **setRegion( _string_ region )**
 - Region identifier; optional. Default is empty meaning 'world'.
 
-**sendUserConnectAndAuthenticate( _int_ ipClient, _void_ authBlob, _int_ authBlobSize, _int_ steamID )**
-- Handles receiving a new connection from a Steam user.  This call will ask the Steam servers to validate the users identity, app ownership, and VAC status.  If the Steam servers are off-line, then it will validate the cached ticket itself which will validate app ownership and identity.  The AuthBlob here should be acquired on the game client using SteamUser()->InitiateGameConnection() and must then be sent up to the game server for authentication.
-
-**createUnauthenticatedUserConnection()**
-- Creates a fake user (ie, a bot) which will be listed as playing on the server, but skips validation.
-
-**sendUserDisconnect( _int_ steamID )**
-- Should be called whenever a user leaves server; lets Steam internally track which users are currently on which servers.
-
-**updateUserData( _int_ steamID, _string_ name, _int_ score )**
-- Update the data to be displayed in the server browser; for regular users you must call this after you recieve a GSUserValidationSuccess callback.
-
-**getAuthSessionTicket( _void_ ticket, _int_ maxTicket, _int_ pcbTicket )**
+**getAuthSessionTicket()**
 - Retrieve ticket to be sent to the entity who wishes to authenticate you (using BeginAuthSession API).
 
 **beginAuthSession( _ _void__ authTicket, _int_ cbAuthTicket, _int_ steamID )**
@@ -117,10 +105,10 @@ Here is a list of all the functions available in the GodotSteam Server module. M
 **requestUserGroupStatus( _int_ steamID, _int_ groupID )**
 - Ask if user is in specified group; results returned by GSUserGroupStatus_t.
 
-**handleIncomingPacket( _void_ data, _int_ cbData, _int_ ip, _int_ port )**
+**handleIncomingPacket( _int_ packet, _int_ ip, _int_ port )**
 - These are used when you've elected to multiplex the game server's UDP socket rather than having the master server updater use its own sockets.
 
-**getNextOutgoingPacket( _void_ out, _int_ maxOut, _int_ address, _int_ port )**
+**getNextOutgoingPacket()**
 - AFTER calling HandleIncomingPacket for any packets that came in that frame, call this. This gets a packet that the master server updater needs to send out on UDP.
 
 **enableHeartbeats( _bool_ active )**
