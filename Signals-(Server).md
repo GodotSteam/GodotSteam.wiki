@@ -11,7 +11,7 @@ Here is a list of all the signals available in the GodotSteam Server module.
 **_server_Disconnected**
 - Called if the client has lost connection to the Steam servers. Real-time services will be disabled until a matching SteamServersConnected_t has been posted.
 
-**_client_approved**
+**_client_Approved**
 - Client has been approved to connect to this game server.
 
 **_client_Denied**
@@ -26,14 +26,8 @@ Here is a list of all the signals available in the GodotSteam Server module.
 **_policy_Response**
 - Received when the game server requests to be displayed as secure (VAC protected).  m_bSecure is true if the game server should display itself as secure to users, false otherwise.
 
-**_gameplay_Stats**
-- Game server gameplay stats info.
-
 **_client_Group_Status**
 - Sent as a reply to RequestUserGroupStatus().
-
-**_reputation**
-- Sent as a reply to GetServerReputation().
 
 **_associate_Clan**
 - Sent as a reply to AssociateWithClan().
