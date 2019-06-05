@@ -260,6 +260,10 @@ The change log for the repository.
 
 **Version 1.0.0**
 - Added: missing server functions
+- Fixed: missing argument in config.py
+- Fixed: missing Godot include that allows more than 5 arguments per function
+- Fixed: a lot of different functions
+- Fixed: issue with include in register_types.cpp
 - Removed: remaining depreciated functions
 - Removed: functions not compatible with new networking functions
 
