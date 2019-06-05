@@ -90,7 +90,7 @@ Here is a list of all the functions available in the GodotSteam Server module. M
 **getAuthSessionTicket()**
 - Retrieve ticket to be sent to the entity who wishes to authenticate you (using BeginAuthSession API).
 
-**beginAuthSession( _ _void__ authTicket, _int_ cbAuthTicket, _int_ steamID )**
+**beginAuthSession( _int_ authTicket, _int_ steamID )**
 - Begin an authenticated session.
 
 **endAuthSession( _int_ steamID )**
