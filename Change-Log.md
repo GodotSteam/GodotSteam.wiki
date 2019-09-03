@@ -1,6 +1,21 @@
 The change log for the repository.
 
 ## Godot 3.x Module
+**Version 3.2 Changes**
+- Added: more verbose response to steamInit, now returns a dictionary
+- Added: missing initialization constants
+- Changed: steamInit to give actual response on Steamworks status (from bool to int)
+- Fixed: currentAppID not utilized correctly
+
+**Version 3.1 Changes**
+- Added: MacOS C++ rule back in for compiling
+- Added: all missing Steam Utils functions (except depreciated or non-relevant functions)
+- Added: additional ENUMS for Steam Utils
+- Added: missing failure conditions for some Steam Utils functions
+- Changed: output for getFriendGamePlayed to show game information even if no valid lobby
+- Changed: order of previous Steam Utils functions to be alphabetical with new ones
+- Changed: gamepad_text_input_dismissed callback
+- Fixed: lobby_message bug, thanks to pull request from Frostings
 
 **Version 3.0 Changes**
 - Added: missing Matchmaking signals/callbacks
@@ -124,6 +139,13 @@ The change log for the repository.
 ***
 
 ## Godot 2 Module
+**Version 1.10 Changes**
+- Added: more verbose response to steamInit, now returns a dictionary
+- Added: missing initialization constants
+- Changed: steamInit to give actual response on Steamworks status (from bool to int)
+- Changed: minor formatting to match Godot 3 version
+- Fixed: currentAppID not utilized correctly
+- Removed: unneeded gameInfo struct
 
 **Version 1.9.3 Changes**
 - Added: networking functions, big thanks to Antokolos
@@ -217,6 +239,12 @@ The change log for the repository.
 ***
 
 ## GodotSteam Minimal (Godot 2.x and 3.x)
+**Version 1.1**
+- Added: more verbose response to steamInit, now returns a dictionary
+- Added: missing initialization constants
+- Changed: steamInit to give actual response on Steamworks status (from bool to int)
+- Fixed: currentAppID not utilized correctly
+
 **Version 1.0.2**
 - Added: compiling flag for Linux and Mac (Godot 2.x only), need for new Steamworks 1.44
 - Added: leaderboard functionality
@@ -231,7 +259,6 @@ The change log for the repository.
 ***
 
 ## GDNative
-
 **Version 2.0.0**
 - Added: all current GodotSteam functions and signals
 - Added: godotsteam.h file
@@ -257,7 +284,6 @@ The change log for the repository.
 ***
 
 ## Server
-
 **Version 1.0.0**
 - Added: missing server functions
 - Fixed: missing argument in config.py
