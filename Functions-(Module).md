@@ -6,7 +6,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 **steamInit()**
 - Starts up the Steam API.
-- BOOL; returns true or false.
+- DICTIONARY; returns a dictionary with an INT 'status' key and a STRING 'verbal' key that is a verbose explanation of the status.
 - This will also return a lot of information about connecting to Steam, mostly useless.
 
 **isSteamRunning()**
