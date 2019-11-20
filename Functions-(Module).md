@@ -21,6 +21,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - This should be run often; best if called in the _process(delta) function.
 - VOID.
 
+***
+
 ### Apps
 
 **isSubscribed()**
@@ -119,6 +121,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Asynchronously retrieves metadata details about a specific file in the depot manifest.
 - VOID; triggers **_file_details_result** callback.
 
+***
+
 ### Controller
 
 **activateActionSet( _int_ controllerHandle, _int_ actionSetHandle )**
@@ -192,6 +196,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **triggerVibration( _int_ controllerHandle, _int_ leftSpeed, _int_ rightSpeed )**
 - Trigger a vibration event on supported controllers.
 - VOID.
+
+***
 
 ### Friends
 
@@ -486,6 +492,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Get a list of user's Steam friends; a mix of different Steamworks API friend functions.
 - ARRAY; returns a list of dictionaries, each containing Steam ID, name, and status.
 
+***
+
 ### Matchmaking
 
 **getFavoriteGames()**
@@ -620,6 +628,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Link two lobbies for the purposes of checking player compatibility.
 - BOOL; returns true or false.
 
+***
+
 ### Music
 
 **musicIsEnabled()**
@@ -654,6 +664,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Set the volume of Steam music. Must pass a float between 0.0 and 1.0.
 - VOID.
 
+***
+
 ### Networking
 
 **acceptP2PSessionWithUser( _int_ steamIDRemote )**
@@ -687,6 +699,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **sendP2PPacket( _int_ steamIDRemote, _array_ data, _int_ sendType, _int_ channel )**
 - Sends a P2P packet to the specified user.
 - BOOL; returns true or false.
+
+***
 
 ### Remote Storage
 
@@ -757,6 +771,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 	- 1<<4 -  Reserved
 	- 0xffffffff -  All
 
+***
+
 ### Screenshots
 
 **hookScreenshots( _bool_ hook )**
@@ -825,6 +841,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Ends an authentication session.
 - VOID.
 
+***
+
 ### User Statistics
 
 **attachLeaderboardUGC()**
@@ -859,7 +877,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - DICTIONARY; returns a dictionary containing a BOOL of success or not and an INT for the percentage.
 
 **getAchievementAndUnlockTime( _string_ name )**
-- Get the achievement status, and the time it was unlocked if unlocked (in seconds since January 1, 19)**.
+- Get the achievement status, and the time it was unlocked if unlocked (in seconds since January 1, 19).
 - DICTIONARY; returns a dictionary containing a BOOL of success or not, a BOOL of whether it was achieved or not, and an INT of the unlock time in Unix.
 
 **getAchievementDisplayAttribute( _string_ name, _string_ key )**
@@ -919,7 +937,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - INT.
 
 **getNumberOfCurrentPlayers()**
--  Get the amount of players currently playing the current game (online + offline)**.
+-  Get the amount of players currently playing the current game (online + offline).
 - VOID; triggers **_number_of_current_players** callback.
 
 **getStatFloat( _string_ name )**
@@ -1006,6 +1024,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Set the max leaderboard details.
 - VOID.
 
+***
+
 ### Utilities
 
 **overlayNeedsPresent()**
@@ -1091,6 +1111,8 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 **startVRDashboard()**
 - Ask SteamUI to create and render its OpenVR dashboard.
 - VOID.
+
+***
 
 ### UGC / Workshop
 
