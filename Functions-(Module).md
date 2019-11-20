@@ -827,182 +827,182 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 ### User Statistics
 
-**attachLeaderboardUGC()
+**attachLeaderboardUGC()**
 - Attaches a piece of user generated content the current user's entry on a leaderboard.
 - VOID; triggers **_leaderboard_ugc_set** callback.
 
-**clearAchievement( _string_ name )
+**clearAchievement( _string_ name )**
 - Clears a given achievement.
 - BOOL; returns true or false.
-**downloadLeaderboardEntries( _int_ start, _int_ end, _int_ type )
+**downloadLeaderboardEntries( _int_ start, _int_ end, _int_ type )**
 - Request all rows for friends of user.
 - VOID; triggers **_leaderboard_scores_downloaded** callback.
 
-**downloadLeaderboardEntriesForUsers( _array_ usersID )
+**downloadLeaderboardEntriesForUsers( _array_ usersID )**
 - Request a maximum of 100 users with only one outstanding call at a time.
 - VOID; triggers **_leaderboard_scores_downloaded** callback.
 
-**findLeaderboard( _string_ name )
+**findLeaderboard( _string_ name )**
 - Find a given leaderboard, by name.
 - VOID; triggers **_leaderboard_find_result**
 
-**findOrCreateLeaderboard( _string_ name, _int_ sortMethod, _int_ displayType )
+**findOrCreateLeaderboard( _string_ name, _int_ sortMethod, _int_ displayType )**
 - Gets a leaderboard by name, it will create it if it's not yet created.
 - VOID; triggers **_leaderboard_find_result** callback.
 
-**getAchievement( _string_ name )
+**getAchievement( _string_ name )**
 - Return true/false if user has given achievement and the bool status of it being achieved or not.
 - DICTIONARY; returns a dictionary containing a BOOL success or not and BOOL achieved or not.
 
-**getAchievementAchievedPercent( _string_ name )
+**getAchievementAchievedPercent( _string_ name )**
 - Returns the percentage of users who have unlocked the specified achievement.
 - DICTIONARY; returns a dictionary containing a BOOL of success or not and an INT for the percentage.
 
-**getAchievementAndUnlockTime( _string_ name )
-- Get the achievement status, and the time it was unlocked if unlocked (in seconds since January 1, 19).
+**getAchievementAndUnlockTime( _string_ name )**
+- Get the achievement status, and the time it was unlocked if unlocked (in seconds since January 1, 19)**.
 - DICTIONARY; returns a dictionary containing a BOOL of success or not, a BOOL of whether it was achieved or not, and an INT of the unlock time in Unix.
 
-**getAchievementDisplayAttribute( _string_ name, _string_ key )
+**getAchievementDisplayAttribute( _string_ name, _string_ key )**
 - Get general attributes for an achievement.
 - STRING.
 
-**getAchievementIcon( _string_ name )
+**getAchievementIcon( _string_ name )**
 - Gets the icon for an achievement
 - VOID; triggers **_user_achievement_icon_fetched** callback.
 
-**getAchievementName( _int_ achievement )
+**getAchievementName( _int_ achievement )**
 - Gets the 'API name' for an achievement index.
 - STRING.
 
-**getDownloadedLeaderboardEntry( _int_ handle, _int_ entryCount )
+**getDownloadedLeaderboardEntry( _int_ handle, _int_ entryCount )**
 - Once all entries are accessed, the data will be freed up and the handle will become invalid, use this to store it.
 - VOID.
 
-**getGlobalStatInt( _string_ name )
+**getGlobalStatInt( _string_ name )**
 - Gets the lifetime totals for an aggregated stat.
 - INT.
 
-**getGlobalStatFloat( _string_ name )
+**getGlobalStatFloat( _string_ name )**
 - Gets the lifetime totals for an aggregated stat.
 - FLOAT.
 
-**getGlobalStatIntHistory( _string_ name )
+**getGlobalStatIntHistory( _string_ name )**
 - Gets the daily history for an aggregated stat.
 - INT.
 
-**getGlobalStatFloatHistory( _string_ name )
+**getGlobalStatFloatHistory( _string_ name )**
 - Gets the daily history for an aggregated stat.
 - FLOAT.
 
-**getLeaderboardDisplayType()
+**getLeaderboardDisplayType()**
 - Returns the display type of a leaderboard handle.
 - INT.
 
-**getLeaderboardEntryCount()
+**getLeaderboardEntryCount()**
 - Get the total number of entries in a leaderboard, as of the last request.
 - INT.
 
-**getLeaderboardName()
+**getLeaderboardName()**
 - Get the name of a leaderboard.
 - STRING.
 
-**getLeaderboardSortMethod()
+**getLeaderboardSortMethod()**
 - Returns the sort order of a leaderboard handle.
 - INT.
 
-**getMostAchievedAchievementInfo()
+**getMostAchievedAchievementInfo()**
 - Gets the info on the most achieved achievement for the game.
 - ARRAY; returns an array of dictionaries with an INT for rank, STRING as name, INT as percent, and BOOl as achieved or not.
 
-**getNumAchievements()
+**getNumAchievements()**
 - Get the number of achievements.
 - INT.
 
-**getNumberOfCurrentPlayers()
--  Get the amount of players currently playing the current game (online + offline).
+**getNumberOfCurrentPlayers()**
+-  Get the amount of players currently playing the current game (online + offline)**.
 - VOID; triggers **_number_of_current_players** callback.
 
-**getStatFloat( _string_ name )
+**getStatFloat( _string_ name )**
 - Get the value of a float statistic.
 - FLOAT.
 
-**getStatInt( _string_ name )
+**getStatInt( _string_ name )**
 - Get the value of an integer statistic.
 - INT.
 
-**getUserAchievement( _int_ steamID, _string_ name )
+**getUserAchievement( _int_ steamID, _string_ name )**
 - Gets the unlock status of the Achievement.
 - DICTIONARY; returns a dictionary with an INT for Steam ID, BOOL for success or not, STRING for name, and BOOL for achieved or not.
 
-**getUserAchievementAndUnlockTime( _int_ steamID, _string_ name )
+**getUserAchievementAndUnlockTime( _int_ steamID, _string_ name )**
 - Gets the achievement status, and the time it was unlocked if unlocked.
 - DICTIONARY; returns a dictionary with a BOOL for success or not, STRING for name, BOOL for achieved or not, INT for unlocked.
 
-**getUserStatFloat( _int_ steamID, _string_ name )
+**getUserStatFloat( _int_ steamID, _string_ name )**
 - Gets the current value of a float stat for the specified user.
 - FLOAT.
 
-**getUserStatInt( _int_ steamID, _string_ name )
+**getUserStatInt( _int_ steamID, _string_ name )**
 - Gets the current value of an integer stat for the specified user.
 - INT.
 
-**indicateAchievementProgress( _string_ name, _int_ currentProgress, _int_ maxProgress )
+**indicateAchievementProgress( _string_ name, _int_ currentProgress, _int_ maxProgress )**
 - Achievement progress, triggers an AchievementProgress callback, that is all. Calling this with X out of X progress will NOT set the achievement, the game must still do that.
 - BOOL; returns true or false.
 
-**requestCurrentStats()
+**requestCurrentStats()**
 - Request all statistics and achievements from Steam servers.
 - BOOL; returns true or false.
 
-**requestGlobalAchievementPercentages()
+**requestGlobalAchievementPercentages()**
 - Asynchronously fetch the data for the percentages.
 - VOID; triggers **_global_achievement_percentages_ready** callback.
 
-**requestGlobalStats( _int_ historyDays )
+**requestGlobalStats( _int_ historyDays )**
 - Asynchronously fetches global stats data, which is available for stats marked as "aggregated" in the App Admin panel of the Steamworks website.  The limit is 60.
 - VOID; triggers **_global_stats_received** callback.
 
-**requestUserStats( _int_ steamID )
+**requestUserStats( _int_ steamID )**
 - Asynchronously downloads stats and achievements for the specified user from the server.
 - VOID; triggers **_user_stats_received** callback.
 
-**resetAllStats( _bool_ achievementsToo )
+**resetAllStats( _bool_ achievementsToo )**
 - Reset all Steam statistics; optional to reset achievements.
 - BOOL; returns true or false.
 
-**setAchievement( _string_ name )
+**setAchievement( _string_ name )**
 - Set a given achievement.
 - BOOL; returns true or false.
 
-**setStatFloat( _string_ name, _float_ value )
+**setStatFloat( _string_ name, _float_ value )**
 - Set a float statistic.
 - BOOL; returns true or false.
 
-**setStatInt( _string_ name, _int_ value )
+**setStatInt( _string_ name, _int_ value )**
 - Set an integer statistic.
 - BOOL; returns true or false.
 
-**storeStats()
+**storeStats()**
 - Store all statistics, and achievements, on Steam servers; must be called to "pop" achievements.
 - BOOL; returns true or false.
 
-**updateAvgRateStat( _string_ name, _float_ thisSession, _double_ sessionLength )
+**updateAvgRateStat( _string_ name, _float_ thisSession, _double_ sessionLength )**
 - Updates an AVGRATE stat with new values.
 - BOOL; returns true or false.
 
-**uploadLeaderboardScore( _int_ score, _bool_ keepBest, _array_ details )
+**uploadLeaderboardScore( _int_ score, _bool_ keepBest, _array_ details )**
 - Upload a leaderboard score for the user.
 - VOID; triggers **_leaderboard_score_uploaded** callback.
 
-**getLeaderboardHandle()
+**getLeaderboardHandle()**
 - Get the currently used leaderboard handle.
 - INT.
 
-**getLeaderboardEntries()
+**getLeaderboardEntries()**
 - Get the currently used leaderboard entries.
 - ARRAY.
 
-**setLeaderboardDetailsMax( _int_ detailsMax )
+**setLeaderboardDetailsMax( _int_ detailsMax )**
 - Set the max leaderboard details.
 - VOID.
 
