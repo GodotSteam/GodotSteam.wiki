@@ -1,13 +1,23 @@
 The change log for the repository.
 
 ## Godot 3.x Module
-**Version 3.2 Changes**
+**Version 3.1 Changes**
+- Added: all remaining User Stats functions
+- Added: missing User Stats constants, mostly leaderboard stuff
+- Added: missing default return values in some functions
+- Changed: getAchievementAndUnlockTime to return actual data
+- Changed: user_achievement_icon_fetched callback to return icon data for parsing in-game
+- Changed: value in D_METHOD for setLeaderboardDetailsMax to match function
+- Changed: getDownloadedLeaderboardEntry to use handle correctly
+- Fixed: delete used memory in getInstalledDepots
+
+**Version 3.0.2 Changes**
 - Added: more verbose response to steamInit, now returns a dictionary
 - Added: missing initialization constants
 - Changed: steamInit to give actual response on Steamworks status (from bool to int)
 - Fixed: currentAppID not utilized correctly
 
-**Version 3.1 Changes**
+**Version 3.0.1 Changes**
 - Added: MacOS C++ rule back in for compiling
 - Added: all missing Steam Utils functions (except depreciated or non-relevant functions)
 - Added: additional ENUMS for Steam Utils
