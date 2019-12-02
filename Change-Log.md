@@ -1,6 +1,16 @@
 The change log for the repository.
 
 ## Godot 3.x Module
+**Version 3.2 Changes**
+- Added: all remaining UGC functions and callbacks
+- Added: all new Remote Play functions and callbacks
+- Added: remaining UGC constants and enums
+- Added: relevant Remote Storage callbacks for UGC
+- Changed: renamed some UGC enums for consistency
+- Changed: getItemDownloadInfo to give proper default return
+- Fixed: a few missing default returns
+- Removed: non-listed UGC enums
+
 **Version 3.1 Changes**
 - Added: all remaining User Stats functions
 - Added: missing User Stats constants, mostly leaderboard stuff
