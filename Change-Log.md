@@ -1,6 +1,23 @@
 The change log for the repository.
 
 ## Godot 3.x Module
+**Version 3.3 Changes**
+- Added: all Steam Input functions; used to be Steam Controller
+- Added: all Steam Input constants
+- Added: new Apps functions
+- Added: missing Friends functions
+- Added: missing Screenshots functions
+- Added: all missing Screenshot constants
+- Changed: removed Steam Controller as it is now depreciated
+- Changed: split up call results and callbacks in godotsteam.h for editing ease
+- Changed: user_stats_received to current_stats_received for requestCurrentStats callback / signal
+- Changed: sorted Apps and Friends functions alphabetically like Steamworks Docs to find new functions easier
+- Changed: getAchievementIcon; now returns the handle
+- Changed: getInputTypeForHandle to output verbose controller type
+- Changed: SteamInput function init to inputInit
+- Changed: SteamInput function shutdown to inputShutdown
+- Removed: user_achievement_icon_fetched signal / callback as it is never called
+
 **Version 3.2 Changes**
 - Added: all remaining UGC functions and callbacks
 - Added: all new Remote Play functions and callbacks
