@@ -1,6 +1,12 @@
 The change log for the repository.
 
 ## Godot 3.x Module
+**Version 3.4.1 Changes**
+- Added: organization separators for all binds
+- Changed: enums are now callable as constants in Godot
+- Changed: case on enums
+- Fixed: some mis-spelling in enums
+
 **Version 3.4 Changes**
 - Added: getAuthSessionTicketID to aquire additional ticket data
 - Added: additional pragma to silence offset warnings in Steamworks SDK itself
