@@ -1,6 +1,20 @@
 The change log for the repository.
 
 ## Godot 3.x Module
+**Version 3.6.1 Changes**
+- Changed: function getLobbyDataByIndex to getAllLobbyData
+- Changed: commented out getAllLobbyData until crash is fixed
+- Fixed: issue where not having the game installed or owning the game caused a crash
+
+**Version 3.6 Changes**
+- Added: newest functions for Apps, Friends, and UserStats
+- Added: all functions and callbacks for Videos
+- Added: MinGW patch file for people using MinGW, thanks to MichaelBelousov
+- Added: all remaining Remote Storage, Utils, and Users functions and callbacks
+- Changed: some User callbacks were actually call results
+- Changed: moved callback code block to end of function block in godotsteam.cpp
+- Fixed: incorrect signal link for unsubscribe_item and subscribe_item callbacks
+
 **Version 3.5 Changes**
 - Added: all Music Remote functions, callbacks, enums, and constants
 - Added: all Parties functions, callbacks, enums, and constants
