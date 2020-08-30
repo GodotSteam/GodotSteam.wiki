@@ -2,7 +2,7 @@
 [Home](https://github.com/Gramps/GodotSteam/wiki)
 
 Change Logs
-* [Godot 3 Module](https://github.com/Gramps/GodotSteam/wiki/Change-Log)
+* [Godot 3 Module](https://github.com/Gramps/GodotSteam/wiki/Godot-3.x-Module-Change-Log)
 
 * [Godot 2 Module](https://github.com/Gramps/GodotSteam/wiki/Godot-2.x-Module-Change-Log)
 
@@ -10,27 +10,30 @@ Change Logs
 
 * [Server](https://github.com/Gramps/GodotSteam/wiki/Server-Change-Log)
 
-[Functions (Module)](https://github.com/Gramps/GodotSteam/wiki/Functions-(Module))
+Functions
+* [Modules](https://github.com/Gramps/GodotSteam/wiki/Functions-(Module))
 
-[Functions (Server)](https://github.com/Gramps/GodotSteam/wiki/Functions-(Server))
+* [Server](https://github.com/Gramps/GodotSteam/wiki/Functions-(Server))
 
-[How To On GDNative](https://github.com/Gramps/GodotSteam/wiki/How-To-On-GDNative)
+How-To
+* [GDNative](https://github.com/Gramps/GodotSteam/wiki/How-To-On-GDNative)
 
-[How To On Godot 2 & 3](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3)
+* [Godot 2 & 3](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3)
 
-[How To Server](https://github.com/Gramps/GodotSteam/wiki/How-To-Server)
+* [Server](https://github.com/Gramps/GodotSteam/wiki/How-To-Server)
 
-[Signals (Module)](https://github.com/Gramps/GodotSteam/wiki/Signals-(Module))
+Signals
+* [Modules](https://github.com/Gramps/GodotSteam/wiki/Signals-(Module))
 
-[Signals (Server)](https://github.com/Gramps/GodotSteam/wiki/Signals-(Server))
+* [Server](https://github.com/Gramps/GodotSteam/wiki/Signals-(Server))
 
 [To Do](https://github.com/Gramps/GodotSteam/wiki/To-Do)
 
 ## Module Quick Links
 
-[Godot 2 Version](https://github.com/Gramps/GodotSteam/tree/master)
+[Godot 2 Version](https://github.com/Gramps/GodotSteam/tree/godot2)
 
-[Godot 3 Version](https://github.com/Gramps/GodotSteam/tree/godot3)
+[Godot 3 Version](https://github.com/Gramps/GodotSteam/tree/master)
 
 [GDNative Version](https://github.com/Gramps/GodotSteam/tree/gdnative)
 
