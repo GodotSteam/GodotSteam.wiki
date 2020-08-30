@@ -1,6 +1,16 @@
 The change log for the repository.
 
 ## Godot 3.x Module
+**Version 3.7 Changes**
+- Added: Networking Sockets class - all functions, enums, structs, and callbacks (still beta in Steamworks)
+- Added: Networking Utils class - all functions, enums, structs, and callbacks (still beta in Steamworks)
+- Added: Game Search callbacks, enums, and functions
+- Added: missing Steam Parties functions
+- Changed: bIOFailure argument naming in godotsteam.cpp to ioFailure
+- Fixed: issue where Cyrillic characters did not display correctly or at all
+- Fixed: call result for JoinParty, was previously callback
+- Removed: mingw_patch.py since it fixes one issue but creates additional issues
+
 **Version 3.6.1 Changes**
 - Changed: function getLobbyDataByIndex to getAllLobbyData
 - Changed: commented out getAllLobbyData until crash is fixed
@@ -339,26 +349,6 @@ The change log for the repository.
 
 ***
 
-## GodotSteam Minimal (Godot 2.x and 3.x)
-**Version 1.1**
-- Added: more verbose response to steamInit, now returns a dictionary
-- Added: missing initialization constants
-- Changed: steamInit to give actual response on Steamworks status (from bool to int)
-- Fixed: currentAppID not utilized correctly
-
-**Version 1.0.2**
-- Added: compiling flag for Linux and Mac (Godot 2.x only), need for new Steamworks 1.44
-- Added: leaderboard functionality
-- Changed: linked against Steamworks 1.44
-
-**Version 1.0.1**
-- Fixed: Linux version now looks for libsteam_api.so in local directory
-
-**Version 1.0.0**
-- Added: all the basic functions for Steamworks
-
-***
-
 ## GDNative
 **Version 2.0.0**
 - Added: all current GodotSteam functions and signals
@@ -385,6 +375,12 @@ The change log for the repository.
 ***
 
 ## Server
+**Version 1.1.0 Changes**
+- Added: Apps, HTTP, Inventory, Networking, UGC, and Utils classes
+- Added: related callbacks, call results, constants, and enums
+- Added: headless server platform for linux
+- Fixed: OSX compiling config rules
+
 **Version 1.0.0**
 - Added: missing server functions
 - Fixed: missing argument in config.py
