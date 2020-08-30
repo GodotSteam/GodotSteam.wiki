@@ -18,7 +18,7 @@ Functions
 How-To
 * [GDNative](https://github.com/Gramps/GodotSteam/wiki/How-To-On-GDNative)
 
-* [Godot 2 & 3](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3)
+* [Godot 2 & 3 Modules](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3)
 
 * [Server](https://github.com/Gramps/GodotSteam/wiki/How-To-Server)
 
