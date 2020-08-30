@@ -1,6 +1,5 @@
-The change log for the master branch.
+The change log for the **master** branch.
 
-## Godot 3.x Module
 **Version 3.7 Changes**
 - Added: Networking Sockets class - all functions, enums, structs, and callbacks (still beta in Steamworks)
 - Added: Networking Utils class - all functions, enums, structs, and callbacks (still beta in Steamworks)
