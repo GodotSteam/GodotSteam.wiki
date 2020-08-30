@@ -1,4 +1,5 @@
-## GDNative
+Change log for the **gdnative** branch.
+
 **Version 2.0.0**
 - Added: all current GodotSteam functions and signals
 - Added: godotsteam.h file
