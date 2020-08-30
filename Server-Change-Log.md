@@ -1,4 +1,5 @@
-## Server
+Change log for the **server** branch.
+
 **Version 1.1.0 Changes**
 - Added: Apps, HTTP, Inventory, Networking, UGC, and Utils classes
 - Added: related callbacks, call results, constants, and enums
