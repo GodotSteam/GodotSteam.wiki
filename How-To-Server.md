@@ -1,15 +1,10 @@
-### In Test
-**Currently the server code is still under construction.**  It has not been tested and should not be used for production games. Once the code is ready, it will be merged into the module branches for Godot 2 and 3.
-
-Those willing to compile and test can follow the instructions below for compiling.  Your mileage may vary.
-
 ### 1. Preparing
 - Download the server branch.
 - Download and unpack the [Steamworks SDK](https://partner.steamgames.com); this requires a Steam developer account.
 - Download and unpack the [Godot source](https://github.com/godotengine/godot), preferably use 3.0 or higher.
 
 ### 2. Copy The Steamworks SDK
-- Move the following to godotsteam/sdk/:
+- Move the following to godotsteam_server/sdk/:
 ````
     sdk/public/
     sdk/redistributable_bin/
@@ -17,16 +12,16 @@ Those willing to compile and test can follow the instructions below for compilin
 ### 3. Folder Layout
 - The repo's directory contents should now look like this:
 ````
-    godotsteam/sdk/public/*
-    godotsteam/sdk/redistributable_bin/*
-    godotsteam/SCsub
-    godotsteam/config.py
-    godotsteam/godotsteam_server.cpp
-    godotsteam/godotsteam_server.h
-    godotsteam/register_types.cpp
-    godotsteam/register_types.h
+    godotsteam_server/sdk/public/*
+    godotsteam_server/sdk/redistributable_bin/*
+    godotsteam_server/SCsub
+    godotsteam_server/config.py
+    godotsteam_server/godotsteam_server.cpp
+    godotsteam_server/godotsteam_server.h
+    godotsteam_server/register_types.cpp
+    godotsteam_server/register_types.h
 ````
-- Now move the "godotsteam" directory into the "modules" directory of the unpacked Godot Engine source.
+- Now move the "godotsteam_server" directory into the "modules" directory of the unpacked Godot Engine source.
 
 ### 4. Compiling
 - Recompile for your platform:
