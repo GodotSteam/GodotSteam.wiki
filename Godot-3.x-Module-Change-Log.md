@@ -1,4 +1,4 @@
-The change log for the repository.
+The change log for the master branch.
 
 ## Godot 3.x Module
 **Version 3.7 Changes**
