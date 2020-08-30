@@ -1,4 +1,5 @@
-## Godot 2 Module
+The change log for the Godot2 branch.
+
 **Version 1.10 Changes**
 - Added: more verbose response to steamInit, now returns a dictionary
 - Added: missing initialization constants
