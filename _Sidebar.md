@@ -1,10 +1,14 @@
 ## Table Of Contents
 [Home](https://github.com/Gramps/GodotSteam/wiki)
+
 Change Logs
-> [Godot 3 Module](https://github.com/Gramps/GodotSteam/wiki/Change-Log)
-> [Godot 2 Module](https://github.com/Gramps/GodotSteam/wiki/Godot-2.x-Module-Change-Log)
-> [GDNative](https://github.com/Gramps/GodotSteam/wiki/GDNative-Change-Log)
-> [Server](https://github.com/Gramps/GodotSteam/wiki/Server-Change-Log)
+* [Godot 3 Module](https://github.com/Gramps/GodotSteam/wiki/Change-Log)
+
+* [Godot 2 Module](https://github.com/Gramps/GodotSteam/wiki/Godot-2.x-Module-Change-Log)
+
+* [GDNative](https://github.com/Gramps/GodotSteam/wiki/GDNative-Change-Log)
+
+* [Server](https://github.com/Gramps/GodotSteam/wiki/Server-Change-Log)
 
 [Functions (Module)](https://github.com/Gramps/GodotSteam/wiki/Functions-(Module))
 
