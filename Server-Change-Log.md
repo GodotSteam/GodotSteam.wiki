@@ -1,5 +1,9 @@
 Change log for the **server** branch.
 
+**Version 1.1.1 Changes**
+- Changed: includes Godot header file to allow more than 5 arguments in a function
+- Fixed: filterText for Steamworks SDK 1.50
+
 **Version 1.1.0 Changes**
 - Added: Apps, HTTP, Inventory, Networking, UGC, and Utils classes
 - Added: related callbacks, call results, constants, and enums
