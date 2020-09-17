@@ -1,4 +1,4 @@
-The change log for the **godot2** branch.
+The change log for the **godot2** branch.  As of 9/17/20 the godot2 branch is retired.  Please use the master / godot3 branch and update your projects.
 
 **Version 1.10 Changes**
 - Added: more verbose response to steamInit, now returns a dictionary
