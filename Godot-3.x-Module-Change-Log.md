@@ -1,5 +1,15 @@
 The change log for the **master** branch.
 
+**Version 3.8 Changes**
+- Added: default argument to steamInit to pull all current stats or not, defaults to true so no one has to change anything
+- Added: new SteamNetworkingMessages class; with functions, callbacks, constants, and enums
+- Added: all missing functions due to 5 argument limit in Godot
+- Changed: filterText updated to match new SDK 1.50 function
+- Changed: HTTP class setCookie to setHTTPCookie to prevent confusion with HTML setCookie
+- Changed: moved fileLoadDialogReponse into html_file_open_dialog callback as it must follow the call anyway
+- Fixed: retrieveConnectionDetails and getAllLobbyData functions
+- Fixed: (probably) various NetworkingSockets and NetworkingUtils functions
+
 **Version 3.7 Changes**
 - Added: Networking Sockets class - all functions, enums, structs, and callbacks (still beta in Steamworks)
 - Added: Networking Utils class - all functions, enums, structs, and callbacks (still beta in Steamworks)
