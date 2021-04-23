@@ -1,5 +1,29 @@
 The change log for the **master** branch.
 
+**Version 3.9.1 Changes**
+- Removed: unused C++ line from config.py for Mac, which caused compiling issues
+
+**Version 3.9 Changes**
+- Added: new UGC functions addRequiredTagGroup, getQueryUGCNumTags, getQueryUGCTag, getQueryUGCTagDisplayName
+- Added: new Friends function activateGameOverlayInviteDialogConnectString
+- Added: default values to leaderboard functions, you can now pass handles for specific leaderboards or use the internally-stored, last-called handle
+- Added: multiple controller types from Input function getInputTypeForHandle
+- Changed: minor readability changes to function arguments and defaults
+- Changed: additional spacing and readability to overall module
+- Changed: replaced leaderboardDetailsMax with k_cLeaderboardDetailsMax
+- Changed: applied EIREXE's UTF-16 fix module-wide
+- Changed: minor corrections to comments and added missing comments
+- Changed: some additional code to some call results and callbacks
+- Changed: metadata length for UGC to 5000 from 255, thanks to EIREXE
+- Changed: beginAuthSession to use new auth function arguments
+- Changed: cancelAuthTicket to actually use the Steamworks function
+- Fixed: renamed addItemToFavorite to addItemToFavorites to match SDK
+- Fixed: incorrect class check in some UGC functions
+- Fixed: minor corrections to various functions
+- Fixed: destroyResult and getResultItemProperty being bound to the wrong functions
+- Removed: setLeaderboardDetailsMax as it is unnecessary
+- Removed: getAuthSessionTicketID as it is no longer useful due to auth function changes
+
 **Version 3.8.2 Changes**
 - Added: different avatar constants
 - Changed: array deletions for Clang, _thanks to thisismike97_
