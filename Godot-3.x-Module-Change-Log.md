@@ -1,6 +1,7 @@
 The change log for the **master** branch.
 
 **Version 3.9.1 Changes**
+- Fixed: destroyResult and getResultItemProperty being bound to the wrong functions
 - Removed: unused C++ line from config.py for Mac, which caused compiling issues
 
 **Version 3.9 Changes**
