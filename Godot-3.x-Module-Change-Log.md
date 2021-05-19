@@ -3,6 +3,7 @@ The change log for the **master** branch.
 **Version 3.9.1 Changes**
 - Added: documentation to P2P functions, constants, and signals; thanks to blaze-the-star
 - Fixed: destroyResult and getResultItemProperty being bound to the wrong functions
+- Fixed: incorrect function bind from pull request
 - Removed: unused C++ line from config.py for Mac, which caused compiling issues
 - Removed: storeStats from setAchievement, resetAllStats as it should be called manually after them
 - Removed: requestCurrentStats from storeStats as it should be called manually
