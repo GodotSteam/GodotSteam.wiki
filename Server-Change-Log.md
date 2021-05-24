@@ -1,5 +1,16 @@
 Change log for the **server** branch.
 
+**Version 1.2 Changes**
+- Added: various notations and spacing
+- Added: addRequiredTagGroup, getQueryUGCTag, getQueryUGCTagDisplayName, and getQueryUGCNumTags functions from UGC
+- Changed: setCookie to setHTTPCookie
+- Fixed: various delete statements
+- Fixed: converting user ID in createQueryUserUGCRequest
+- Fixed: metadata length in setItemMetadata
+- Fixed: library paths in config.py
+- Removed: compiling flag in config.py for OSX
+- Removed: ticket struct as it causes craches
+
 **Version 1.1.1 Changes**
 - Changed: includes Godot header file to allow more than 5 arguments in a function
 - Fixed: filterText for Steamworks SDK 1.50
