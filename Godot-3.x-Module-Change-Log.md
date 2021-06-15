@@ -3,6 +3,10 @@ The change log for the **master** branch.
 **Version 3.9.4 Changes**
 - Fixed: conversion issue in getGlobalStatInt and getGlobalStatIntHistory that caused compiling failure on Linux
 
+**Version 3.9.3 Changes**
+- Changed: restored getGlobalStatInt and getGlobalStatIntHistory
+- Fixed: various "band-aid" fixes for functions in HTTP by IlyaStuurFedorov
+
 **Version 3.9.2 Changes**
 - Added: getNextMostAchievedAchievementInfo function, moved out of getMostAchievedAchievementInfo
 - Fixed: getMostAchievedAchievementInfo causing a crash
