@@ -1,7 +1,38 @@
-# To-Do List
-Here is a short-list of additional things still needed:
+Short lists of things still needed to do with the project.
 
-**Module**
+***
+### Current Class Implementation</h2>
+All Steamworks classes are implemented in the module.
+
+- ~~Apps _(complete)_~~
+- ~~Controller _(depreciated)_~~
+- ~~Friends _(complete)_~~
+- ~~Game Search _(complete)_~~
+- ~~HTML Surface _(complete)_~~
+- ~~HTTP _(complete)_~~
+- ~~Input _(complete)_~~
+- ~~Inventory _(complete)_~~
+- ~~Matchmaking _(complete)_~~
+- ~~Matchmaking Servers _(complete)_~~
+- ~~Music _(complete)_~~
+- ~~Music Remote _(complete)_~~
+- ~~Networking _(complete)_~~
+- ~~Networking Sockets _(complete)_~~
+- ~~Networking Utils _(complete)_~~
+- ~~Parties _(complete)_~~
+- ~~RemotePlay _(complete)_~~
+- ~~Remote Storage _(complete)_~~
+- ~~Screenshots _(complete)_~~
+- ~~UGC _(complete)_~~
+- ~~User _(complete)_~~
+- ~~User Stats _(complete)_~~
+- ~~Utils _(complete)_~~
+- ~~Video _(complete)_~~
+
+***
+
+### Both Modules
+
 - Fix _get_app_dependencies_result call result, missing array of app dependencies.
 - sendHTTPRequest and sendHTTPRequestAndStreamResponse might need fixed up.
 - getConnectedControllers() doesn't send back any data.
@@ -37,9 +68,13 @@ Here is a short-list of additional things still needed:
 - ~~Add if/else for io failure in call results.~~
 - ~~Create tutorial on rich presence.~~
 
-**GDNative**
-- Re-work everything for newest NativeScript / GDNative.
+***
 
-**Server**
+### GDNative
+- Re-work everything for newest NativeScript / GDNative after Godot 4 is released.
+
+***
+
+### Server
 - Create dedicated server tutorial.
 - ~~Continue work on basic Steam server functionality.~~
