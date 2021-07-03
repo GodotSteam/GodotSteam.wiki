@@ -1,5 +1,9 @@
 The change log for the **master** branch.
 
+**Version 3.9.5 Changes**
+- Added: setLeaderboardDetailsMax function back in to set the internal details variable
+- Fixed: leaderboard_scores_downloaded sigal to provide the actual details for leaderboard results
+
 **Version 3.9.4 Changes**
 - Fixed: conversion issue in getGlobalStatInt and getGlobalStatIntHistory that caused compiling failure on Linux
 
