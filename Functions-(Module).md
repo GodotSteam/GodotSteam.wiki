@@ -992,6 +992,10 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 - Set a given achievement.
 - BOOL; returns true or false.
 
+**setLeaderboardDetailsMax( _int_ max )**
+- Set the maximum number of details to return for leaderboard entries.
+- INT; returns the newly set leaderboard details max.
+
 **setStatFloat( _string_ name, _float_ value )**
 - Set a float statistic.
 - BOOL; returns true or false.
