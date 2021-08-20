@@ -1,5 +1,8 @@
 Change log for the **server** branch.
 
+**Version 1.2.2 Changes**
+- Added: Added: ability to provide different locations for custom modules, thanks to dsnopek
+
 **Version 1.2 Changes**
 - Added: various notations and spacing
 - Added: addRequiredTagGroup, getQueryUGCTag, getQueryUGCTagDisplayName, and getQueryUGCNumTags functions from UGC
