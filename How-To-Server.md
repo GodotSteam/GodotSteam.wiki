@@ -11,6 +11,7 @@ This how-to covers compiling the GodotSteam server code; used primarily for dedi
 Unzip the Godot Engine source code and place the contents into a folder.  For the purpose of this how-to we will name the folder **godot**.
 
 Unzip the GodotSteam you downloaded and copy the **godotsteam_server** folder from it into the **godot/modules/** folder.
+ - NOTE: You may now put the **godotsteam** folder anywhere you want and just append the ````custom_modules=```` flag in SCONS as long as it points to the **godotsteam** folder's location. For example: ````scons platform=windows production=yes tools=yes target=release_debug custom_modules=C:\stuff\godotsteam````.
 
 #### Alternate Preparation Option
 - [Downloading pre-compiled versions of the GodotSteam editor and template.](https://github.com/Gramps/GodotSteam/releases)
