@@ -1,5 +1,9 @@
 The change log for the **master** branch.
 
+**Version 3.9.6 Changes**
+- Added: ability to provide different locations for custom modules, thanks to dsnopek
+- Changed: gamepad_text_input_dismissed to return submitted boolean and use UTF8 string, thanks to EIREXE
+
 **Version 3.9.5 Changes**
 - Added: setLeaderboardDetailsMax function back in to set the internal details variable
 - Fixed: leaderboard_scores_downloaded sigal to provide the actual details for leaderboard results
