@@ -7,12 +7,13 @@ These instructions should work for both 2.x and 3.x versions of the GodotSteam m
 - [Download the branch corresponding to your Godot version.](https://github.com/Gramps/GodotSteam)
 - [Download the Steamworks SDK.](https://partner.steamgames.com)
 - [Download the Godot Engine source.](https://github.com/godotengine/godot)
-	- For GodotSteam with Godot 2, preferably use 2.1.6. [You can find it in the tags section.](https://github.com/godotengine/godot/tags)
-	- For GodotSteam with Godot 3, preferably use 3.3.2. [You can find it in the tags section.](https://github.com/godotengine/godot/tags)
+	- For GodotSteam with Godot 2, preferably use 2.1.6 (or the latest). [You can find it in the tags section.](https://github.com/godotengine/godot/tags)
+	- For GodotSteam with Godot 3, preferably use 3.3.3 (or the latest). [You can find it in the tags section.](https://github.com/godotengine/godot/tags)
 
 Unzip the Godot Engine source code and place the contents into a folder.  For the purpose of this how-to we will name the folder **godot**.
 
 Unzip the GodotSteam you downloaded and copy the **godotsteam** folder from it into the **godot/modules/** folder.
+ - NOTE: You may now put the **godotsteam** folder anywhere you want and just append the ````custom_modules=```` flag in SCONS as long as it points to the **godotsteam** folder's location. For example: ````scons platform=windows production=yes tools=yes target=release_debug custom_modules=C:\stuff\godotsteam````.
 
 #### Alternate Preparation Option
 - [Downloading pre-compiled versions of the GodotSteam editor and template.](https://github.com/Gramps/GodotSteam/releases)
