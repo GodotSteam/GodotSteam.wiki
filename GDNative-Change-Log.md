@@ -6,6 +6,9 @@ Change log for the **gdnative** branch.
 - Removed: enums as they don't work in GDNative
 - Removed: default arguments for functions as they don't work in GDNative
 
+**Version 2.1.0 Changes**
+- Added: Steamworks P2P functions thanks to Antokolos
+
 **Version 2.0.0 Changes**
 - Added: all current GodotSteam functions and signals
 - Added: godotsteam.h file
