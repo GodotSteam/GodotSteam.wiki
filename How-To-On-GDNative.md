@@ -95,7 +95,7 @@ You should end up with a GDNative folder that looks something like this:
 	````
 - **Linux and Mac users**, follow these steps:
 	- **Note:** Linux users must use platform=linux or you'll get errors
-	- Simply CD into the **GodotSteam** folder and run:
+	- Simply CD into the root of the **GDNative** folder and run:
 	````
 		scons platform=<your platform>
 	````
@@ -103,7 +103,7 @@ You should end up with a GDNative folder that looks something like this:
 ***
 
 ### 5. Adding It To Your Project
-- Copy the resulting file from your **/bin/win64 or /bin/linux or /bin/osx** folder and copy the matching Steam API file into an **/addons/godotsteam** folder inside your **game's project folder**. For example:
+- Copy the resulting file from your **/bin/win64 or /bin/linuxbsd or /bin/osx** folder and copy the matching Steam API file into an **/addons/godotsteam** folder inside your **game's project folder**. For example:
 	- For Windows: /addons/godotsteam/win64/, you want **godotsteam.dll** and **steam_api64.dll**.
 	- For Linux: /addons/godotsteam/linux/, you want **libgodotsteam.so** and **libsteam_api.so**.
 	- For Mac: /addons/godotsteam/osx, you want **libgodotsteam.dylib** and **libsteam_api.dylib**.
