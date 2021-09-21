@@ -1,5 +1,22 @@
 The change log for the **master** branch.
 
+**Version 3.10 Changes**
+- Added: various Steam Deck specific functions, thanks to EIREXE
+- Added: new AppLists class of functions and callbacks
+- Added: new or missing App functions, callbacks, and enums
+- Added: OverlayToWebPageMode enum and unread_chat_messages_changed callback for Friends class
+- Added: new Input functions and callbacks
+- Added: new Parental Settings fuctions, callback, and enums
+- Added: new Remote Storage functions, callback, and enums
+- Added: new UGC functions, callbacks, and enum
+- Added: memory allocation corrections
+- Changed: updated various Input class functions
+- Changed: lots of argument names internally, has no effect on usage
+- Fixed: some enum names
+- Fixed: various server list filter functions in Matchmaking Servers class
+- Fixed: receivedRelayAuthTicket, getGameCoordinatorServerLogin, FindRelayAuthTicketForServer in Networking Sockets class
+- Removed: second call for steam_api.h in godotsteam.cpp
+
 **Version 3.9.7 Changes**
 - Added: two Matchmaking Server call results
 - Added: requestHandle to various HTTP functions so handle can be passed
