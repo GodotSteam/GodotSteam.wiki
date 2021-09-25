@@ -91,13 +91,13 @@ You should end up with a GDNative folder that looks something like this:
 	- Now build the solution.
 	- **Alternatively,** you can also run the following in the VS Command Prompt:
 	````
-		scons platform=windows
+		scons platform=windows production=yes target=release
 	````
 - **Linux and Mac users**, follow these steps:
 	- **Note:** Linux users must use platform=linux or you'll get errors
 	- Simply CD into the root of the **GDNative** folder and run:
 	````
-		scons platform=<your platform>
+		scons platform=<your platform> production=yes target=release
 	````
 
 ***
