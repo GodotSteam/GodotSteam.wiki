@@ -20,7 +20,7 @@ Functions
 How-To
 * [GDNative](https://github.com/Gramps/GodotSteam/wiki/How-To-On-GDNative)
 
-* [Godot 2 & 3 Modules](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3)
+* [Godot 2, 3, 4 Modules](https://github.com/Gramps/GodotSteam/wiki/How-To-On-Godot-2-&-3)
 
 * [Server](https://github.com/Gramps/GodotSteam/wiki/How-To-Server)
 
@@ -36,6 +36,8 @@ Signals
 [Godot 2 Version](https://github.com/Gramps/GodotSteam/tree/godot2)
 
 [Godot 3 Version](https://github.com/Gramps/GodotSteam/tree/master)
+
+[Godot 4 Version](https://github.com/Gramps/GodotSteam/tree/godot4)
 
 [GDNative Version](https://github.com/Gramps/GodotSteam/tree/gdnative)
 
