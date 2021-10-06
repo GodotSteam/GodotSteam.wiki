@@ -2,6 +2,8 @@
 [Home](https://github.com/Gramps/GodotSteam/wiki)
 
 Change Logs
+* [Godot 4 Module](https://github.com/Gramps/GodotSteam/wiki/Godot-4.x-Module-Change-Log)
+
 * [Godot 3 Module](https://github.com/Gramps/GodotSteam/wiki/Godot-3.x-Module-Change-Log)
 
 * [Godot 2 Module](https://github.com/Gramps/GodotSteam/wiki/Godot-2.x-Module-Change-Log)
