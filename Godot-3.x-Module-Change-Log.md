@@ -2,7 +2,7 @@ The change log for the **master** branch.
 
 **Version 3.10.4 Changes**
 - Added: new helper functions for newer networking classes, translations for steamnetworkingtypes
-- Fixed: default argument inputInit function, _thanks to hhyyrylainen_
+- Fixed: default argument inputInit function, thanks to hhyyrylainen
 
 **Version 3.10.3 Changes**
 - Changed: various internal variable / arguments names for clarity, will affect signal-returned dictionaries
