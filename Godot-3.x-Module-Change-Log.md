@@ -1,5 +1,19 @@
 The change log for the **master** branch.
 
+**Version 3.10.4 Changes**
+- Added: new helper functions for newer networking classes, translations for steamnetworkingtypes
+- Fixed: default argument inputInit function, _thanks to hhyyrylainen_
+
+**Version 3.10.3 Changes**
+- Changed: various internal variable / arguments names for clarity, will affect signal-returned dictionaries
+
+**Version 3.10.2 Changes**
+- Removed: not logged in as error condition in steamInit function
+
+**Version 3.10.1 Changes**
+- Changed: various compilation errors for OSX, thanks to SapphireMH
+- Removed: receiveRelayAuthTicket, findRelayAuthTicketForServer, getHostedDedicatedServerAddress, and getGameCoordinatorServerLogin as they rely on datagram header that was removed from base SDK
+
 **Version 3.10 Changes**
 - Added: various Steam Deck specific functions, thanks to EIREXE
 - Added: new AppLists class of functions and callbacks
