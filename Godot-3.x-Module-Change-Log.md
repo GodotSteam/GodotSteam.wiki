@@ -1,5 +1,9 @@
 The change log for the **master** branch.
 
+**Version 3.10.5 Changes**
+- Added: more helper functions for newer networking classes, translations for steamnetworkingtypes
+- Fixed: lots of compiler warnings on Linux, thanks to gregcsokas
+
 **Version 3.10.4 Changes**
 - Added: new helper functions for newer networking classes, translations for steamnetworkingtypes
 - Fixed: default argument inputInit function, thanks to hhyyrylainen
