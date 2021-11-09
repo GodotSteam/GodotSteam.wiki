@@ -1,5 +1,8 @@
 Change log for the **server** branch.
 
+**Version 1.2.4 Changes**
+- Fixed: lots of compiler warnings on Linux, thanks to gregcsokas
+
 **Version 1.2.3 Changes**
 - Added: missing functions to Apps class
 - Added: new functions and callbacks to UGC class
