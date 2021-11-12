@@ -1,5 +1,7 @@
 Change log for the **server** branch.
 
+NOTICE: As of 11/11/21 the server branch is retired. It has been merged into the master / godot 3 branch; please use that one and update your projects.
+
 **Version 1.2.4 Changes**
 - Fixed: lots of compiler warnings on Linux, thanks to gregcsokas
 
