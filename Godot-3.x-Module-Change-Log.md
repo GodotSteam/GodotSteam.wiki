@@ -1,5 +1,11 @@
 The change log for the **master** branch.
 
+**Version 3.11 Changes**
+- Added: server branch merged into master
+- Changed: spacing in default arguments in godotsteam.h
+- Changed: renamed STEAM_GAMESERVER_CALLBACK as STEAM_CALLBACK
+- Removed: SteamGameServer_RunCallbacks function
+
 **Version 3.10.5 Changes**
 - Added: more helper functions for newer networking classes, translations for steamnetworkingtypes
 - Fixed: lots of compiler warnings on Linux, thanks to gregcsokas
