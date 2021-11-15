@@ -119,7 +119,7 @@ I suggest checking out the various tutorials available here in the documentation
 ***
 
 ### 7. Exporting / Shipping
-[Check out the exporting and shipping tutorial to learn more details about process.](https://gramps.github.io/GodotSteam/tutorials-exporting-shipping.html")  Here are a few important bits though:
+[Check out the exporting and shipping tutorial to learn more details about process.](https://gramps.github.io/GodotSteam/tutorials-exporting-shipping.html) Here are a few important bits though:
 - Your game must ship with the executable and Steam API DLL/SO/DyLIB to function. Lack of the Steam API DLL/SO/DyLib (for your respective OS) will cause it fail and crash. Do not, however, ship your **_steam_appid.txt_** file; it is a harmless file to include by Valve recommends you do not.
 - **NOTE:** For Linux, some users may experience problems with the editor or game finding the **_libsteam_api.so_** file even with it right there in the directory. It is actually an issue with how Steam installed that file on the system. [Read more on this in the Linux Caveats tutorial.](https://gramps.github.io/GodotSteam/tutorials-linux-caveats.html)
 - **NOTE:** For OSX, the **_libsteam_api.dylib_** must be in the **Content/MacOS/** folder in your application zip or the game will crash. [Read more on this in the Mac Exporting tutorial.](https://gramps.github.io/GodotSteam/tutorials-mac-export.html)  Those of you using the pre-compiled OSX template from the GodotSteam release section can ignore this as **_libsteam_api.dylib_** is already included.
