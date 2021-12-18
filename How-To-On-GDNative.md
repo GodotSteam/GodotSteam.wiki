@@ -1,21 +1,17 @@
-These steps most likely will not work correctly as the branch is still under development.  I will attempt re-writing the whole thing once Godot 4 is released.
-
-***
-
 ### 1. Preparing
 
 - Create a new folder and call it **GDNative** (or whatever you want).
 - Download this repository and unpack it into the **GDNative** folder.
 - Download the [Steamworks SDK](https://partner.steamgames.com); this requires a Steam developer account.
 	- Unpack the Steamworks SDK then copy the **public** and **redistributable_bin** to the **/godotsteam/sdk** folder in the unpacked repo folder.
-- Download the [Godot 3.3.3 binary](https://github.com/GodotBuilder/godot-builds/releases) if you do not have it already.
-	- _Preferably you use the **Godot 3.3.3 binary**, at this time of writing._
+- Download the [Godot 3.4 binary](https://github.com/GodotBuilder/godot-builds/releases) if you do not have it already.
+	- _Preferably you use the **Godot 3.4 binary**, at this time of writing._
 	- Unpack it and place it in the root of the **GDNative** folder.
-- Download the [Godot cpp](https://github.com/godotengine/godot-cpp), the 3.3 branch.
+- Download the [Godot cpp](https://github.com/godotengine/godot-cpp), the 3.4 branch.
 	- Unpack the **godot_cpp** into the **GDNative** folder.
 	- **Alternatively**, you can just use these commands inside the **GDNative** folder to clone them:
 	````
-		git clone --recursive -b 3.3 https://github.com/godotengine/godot-cpp
+		git clone --recursive -b 3.4 https://github.com/godotengine/godot-cpp
 	````
 
 #### Alternate Preparation Option
@@ -38,7 +34,7 @@ Once you have the pre-compiles and Steamworks SDK, skip ahead to Step 5 in this 
 
 You should end up with a GDNative folder that looks something like this:
 ```
-	Godot_v3.3.3-stable_x11.64 (or whatever your binary is for your platform)
+	Godot_v3.4-stable_x11.64 (or whatever your binary is for your platform)
 	godot-cpp/
 	--- bin/*
 	--- godot-headers/*
