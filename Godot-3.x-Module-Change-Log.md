@@ -1,5 +1,8 @@
 The change log for the **master** branch.
 
+**Version 3.12.1 Changes**
+- Fixed: incorrect case on app_installed and app_uninstalled, thanks to craftablescience
+
 **Version 3.12 Changes**
 - Added: missing D_METHOD to all functions, should show the right argument names in-editor
 - Added: Input origin enums for PS5 and Steam Deck
