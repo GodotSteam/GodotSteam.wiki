@@ -886,7 +886,7 @@ Here is a list of all the functions available in the GodotSteam module. Many wil
 
 **getAchievementIcon( _string_ name )**
 - Gets the icon for an achievement
-- VOID; triggers **_user_achievement_icon_fetched** callback.
+- VOID.
 
 **getAchievementName( _int_ achievement )**
 - Gets the 'API name' for an achievement index.
